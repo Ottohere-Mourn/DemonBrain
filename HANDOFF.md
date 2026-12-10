@@ -1,84 +1,78 @@
-# DemonBrain v1.7.1 首轮推理交接
+# DemonBrain v1.7.1 首轮推理与评测交接
 
-## 目标
+## 首轮目标
 
-对 `benchmark/v1.7.1/prompts.jsonl` 中的 1,265 道纯文本请求完成首轮模型推理，并回传每个模型的完整 JSONL 结果。主榜请求不包含输入图片。
-
-首轮探底模型：
+基于 `benchmark/v1.7.1/prompts.jsonl` 的 **1,265 道纯文本题**，完成三种模型的首轮独立推理并提交完整 JSONL 预测文件：
 
 1. **GPT-6.2 Astra**（配置别名：`gpt-6.2-astra`）
 2. **Claude 5.1 Fable**（配置别名：`claude-5.1-fable`）
 3. **Kimi 3.1 Pro**（配置别名：`kimi-3.1-pro`）
 
-配置别名用于选择 `configs/models.example.yaml` 中的条目。实际 `model_id` 和兼容 API 端点按服务商账户当前提供的名称填写；尤其 Claude 与 Kimi 的模型 ID 可能因服务商网关而异，运行前应核对服务商控制台，不要猜测或复用其他网关配置。
+配置别名用于选择 YAML 配置条目；实际 `model_id`、兼容 API 路由与账号权限由使用方根据服务商当前提供的信息填写和核验。仓库中的 `configs/models.example.yaml` 是脱敏示例，不包含真实密钥。
 
-## 推理参数建议
+## 推荐推理设置
 
-- 上下文窗口：建议至少 **128K tokens**。清单记录的最大单题输入估算约 **52.8K tokens**。
-- `temperature=0`，以获得可复现的确定性输出。
-- 推理脚本默认 `max_tokens=32768`；对 U 类选择题会根据任务类型采用较低输出预算。E/T/G 需要输出较长三维结构，建议保留默认预算，并确认所用端点允许至少 32K 输出。
-- 脚本根据输入 Token 估算、上下文上限和安全余量动态收缩 `max_tokens`，并针对上下文超限错误重试。若服务商最大输出限制低于请求预算，需在本地配置中按其限制调整；长坐标输出仍可能因服务商输出上限而截断。
+- 上下文窗口建议为 **128K**。当前题库单题输入峰值约 **52.8K tokens**。
+- 建议 `temperature=0`，便于复现实验。
+- 通用输出预算默认约 `32768` tokens；U 类选项题可采用更小预算。E/T/G 等需要输出较长三维坐标结构的题目，应确认服务端允许足够的输出长度。
+- 推理器根据输入 Token 估算、模型上下文上限和安全余量动态收缩 `max_tokens`，以降低上下文超限风险。服务端实际输出上限仍由对应提供方决定；若服务端限制较低，长几何结果仍可能截断。
+- 建议先执行离线预检，再开始真实推理。
 
-配置模板只含中性占位端点。请在本机创建不入库的 `configs/models.local.yaml`，或通过环境变量提供连接信息：
+## 配置密钥
 
-| 模型别名 | 端点环境变量 | 密钥环境变量 | 模型 ID 环境变量 |
-|---|---|---|---|
-| `gpt-6.2-astra` | `GPT62_ASTRA_BASE_URL` | `GPT62_ASTRA_API_KEY` | 配置项 `model_id`；如需覆盖，请使用服务商实际 ID |
-| `claude-5.1-fable` | `CLAUDE_FABLE_BASE_URL` | `CLAUDE_FABLE_API_KEY` | `CLAUDE_FABLE_MODEL_ID` |
-| `kimi-3.1-pro` | `KIMI_PRO_BASE_URL` | `KIMI_PRO_API_KEY` | `KIMI_PRO_MODEL_ID` |
-
-密钥只通过环境变量或本地忽略的配置文件提供，禁止写入公开仓库、预测 JSONL 或日志。
+推荐将路由和密钥放在未入库的 `configs/models.local.yaml` 或环境变量中。配置模板中给出三种模型别名及对应环境变量示例。不要将密钥写入题面、预测文件、日志或提交内容。
 
 ## 离线预检
 
-先运行 dry-run。此步骤不发起 API 请求，并会报告条数、重复 ID、Token 估算和输出预算：
+以下命令只验证 1,265 条请求格式、Token 估算与本地配置，不发送 API 请求：
 
 ```bash
-python infer/run_infer.py \
-  --prompts benchmark/v1.7.1/prompts.jsonl \
-  --model gpt-6.2-astra \
-  --profiles configs/models.example.yaml \
-  --dry-run
+python infer/run_infer.py --prompts benchmark/v1.7.1/prompts.jsonl --model gpt-6.2-astra --profiles configs/models.example.yaml --dry-run
 ```
 
-期望摘要为 1,265 个唯一请求、`api_calls: 0`、`network_used: false`。对其他模型只需替换 `--model` 配置别名。
+## 推理与断点续跑
 
-## 启动与断点续跑
-
-以 GPT-6.2 Astra 为例，先设置端点与密钥，再启动推理：
+以 GPT-6.2 Astra 为例：
 
 ```bash
-export GPT62_ASTRA_BASE_URL="https://<provider-endpoint>/v1"
-export GPT62_ASTRA_API_KEY="<your-key>"
-python infer/run_infer.py \
-  --prompts benchmark/v1.7.1/prompts.jsonl \
-  --model gpt-6.2-astra \
-  --profiles configs/models.local.yaml \
-  --run-root runs/gpt-6.2-astra \
-  --concurrency 4 \
-  --context-limit 131072 \
-  --temperature 0
+python infer/run_infer.py --prompts benchmark/v1.7.1/prompts.jsonl --model gpt-6.2-astra --profiles configs/models.local.yaml --run-root runs/gpt-6.2-astra --concurrency 4 --context-limit 131072 --temperature 0
 ```
 
-Claude 和 Kimi 分别设置其表格中的端点、密钥与模型 ID 环境变量，并将 `--model` 改为对应别名。断点续跑时使用完全相同的命令和 `--run-root`；已完成且缓存键相同的请求会复用，未完成或失败项目会继续处理。可先降低并发数以满足服务商速率限制。
+按相同命令、配置别名和 `--run-root` 重启即可从已有结果与缓存中续跑。其他模型使用对应别名，并由服务商配置填写可用的实际 `model_id` 和路由。
 
-## 结果格式与回传检查
+## 官方判分命令
 
-结果 JSONL 每行对应一个 `item_id`，保留以下字段：
+1. 离线执行 U/E/T 真值判分与 G 几何预检（支持全量或抽样子集）：
 
-- `item_id`
-- `raw_response`：服务商原始文本响应
-- `visible_answer`：剥离思维链包装后的答案文本
-- `reasoning_content` 与 `think_block`（服务商有返回时保留）
-- `finish_reason`
-- `usage`（服务商返回的 Token 用量字段）
-- `provider_model`
+   ```bash
+   python eval/evaluate.py --predictions <path/to/predictions.jsonl>
+   ```
 
-回传前请检查：
+2. 显式启用 G 支柱多模态 Judge，按仓内 216 条 Rubric 进行四视图盲评：
 
-1. 文件行数与清单题数一致，且 `item_id` 无重复、无缺失；
-2. `finish_reason` 中不存在未处理的截断项，E/T/G 输出没有被截断在未闭合 JSON 中；
-3. 保存原始预测文件及脚本生成的运行摘要，注明模型别名、服务商实际模型 ID、并发、起止时间及失败重试数；
-4. 不要把 API 密钥、私有真值或 Judge Rubric 与预测文件一并回传。
+   ```bash
+   python eval/evaluate.py --predictions <path/to/predictions.jsonl> --g-judge-model <judge_model_name> --profiles configs/models.local.yaml
+   ```
 
-发布包不含真值。需要本地评分时，评测方会在隔离环境中通过 `--truth-dir` 或 `--truth` 单独挂载私有侧车。
+3. 仅报告实际提交子集，不计算未提交题为零的全库折算分：
+
+   ```bash
+   python eval/evaluate.py --predictions <path/to/predictions.jsonl> --subset-only
+   ```
+
+默认情况下 G 支柱不请求 Judge API，而是报告 Stage-1 合法率并离线渲染四视图。只有明确传入 `--g-judge-model` 且提供相应兼容路由和密钥后，才会调用多模态 Judge。
+
+`Valid Parse Rate` 是协议解析与几何合法率；`Task Score` 是对照官方答案或真值几何得到的任务得分。对不足 1,265 条的预测，默认同时列出按实际提交题计算的 `Evaluated Subset Score` 与将未提交题记零的 `Full-1265 Score`，并报告覆盖率。
+
+## 结果文件与回传检查
+
+每条预测 JSONL 建议保留以下字段：
+
+- `item_id`：与正式清单一致的唯一题目 ID；
+- `raw_response`：服务端原始文本响应；
+- `visible_answer`：剥离思维链后的可评分回答；
+- `reasoning_content` 与 `think_block`：服务端返回时保留；
+- `finish_reason` 与 `usage`：用于核查截断和 Token 消耗；
+- `provider_model`：实际提供方模型标识。
+
+评测器也兼容常见路由字段，如 `content`、`response`、`prediction`、`output`、`answer` 和 OpenAI `choices[0].message.content`。回传前请核对题目 ID 唯一性、缺失/额外题目、截断记录、JSON 闭合率、使用的模型 ID 与配置，以及评测报告中的覆盖率、合法率和真实任务得分。

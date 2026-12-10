@@ -1,6 +1,4 @@
-# Private answer/truth sidecars and credentials
-private_truth/
-**/private_truth/
+# Credentials and machine-local configuration
 .env
 .env.*
 *.local.yaml
@@ -14,13 +12,6 @@ cache/
 .cache/
 **/.cache/
 *.bundle
-*truth*.json
-*truth*.jsonl
-*truth*.json.gz
-*rubric*.json
-*rubric*.jsonl
-*answer*.json
-*answer*.jsonl
 local_viewer*/
 **/local_viewer*/
 __pycache__/

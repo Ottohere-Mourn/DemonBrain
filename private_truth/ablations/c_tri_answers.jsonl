@@ -1,0 +1,90 @@
+{"item_id":"C1_01_M1","answer":"C","source_sha256":"5215ef74dbbc3a1c0ecf8d0937adde745bbcbd65d8facd228d9f3371991da435","source_name":"mug","mode":"M1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_01_V1","answer":"C","source_sha256":"5215ef74dbbc3a1c0ecf8d0937adde745bbcbd65d8facd228d9f3371991da435","source_name":"mug","mode":"V1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_01_A1","answer":"C","source_sha256":"5215ef74dbbc3a1c0ecf8d0937adde745bbcbd65d8facd228d9f3371991da435","source_name":"mug","mode":"A1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_02_M1","answer":"B","source_sha256":"de5c6cc51cdb5bcfad8bd7128b7ff0e37a34e6f4f8deddec82bb8634c25cc20d","source_name":"tool-axe","mode":"M1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_02_V1","answer":"B","source_sha256":"de5c6cc51cdb5bcfad8bd7128b7ff0e37a34e6f4f8deddec82bb8634c25cc20d","source_name":"tool-axe","mode":"V1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_02_A1","answer":"B","source_sha256":"de5c6cc51cdb5bcfad8bd7128b7ff0e37a34e6f4f8deddec82bb8634c25cc20d","source_name":"tool-axe","mode":"A1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_03_M1","answer":"F","source_sha256":"9bd9db117db654cf1157439d1257a8fc5915ea77a94fb876a5056522b9e49f46","source_name":"bread","mode":"M1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_03_V1","answer":"F","source_sha256":"9bd9db117db654cf1157439d1257a8fc5915ea77a94fb876a5056522b9e49f46","source_name":"bread","mode":"V1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_03_A1","answer":"F","source_sha256":"9bd9db117db654cf1157439d1257a8fc5915ea77a94fb876a5056522b9e49f46","source_name":"bread","mode":"A1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_04_M1","answer":"F","source_sha256":"c049e479d0fa31d7cae7a3f4fe239172e7117789fdd10be4be5bddde6239d59f","source_name":"wheel","mode":"M1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_04_V1","answer":"F","source_sha256":"c049e479d0fa31d7cae7a3f4fe239172e7117789fdd10be4be5bddde6239d59f","source_name":"wheel","mode":"V1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_04_A1","answer":"F","source_sha256":"c049e479d0fa31d7cae7a3f4fe239172e7117789fdd10be4be5bddde6239d59f","source_name":"wheel","mode":"A1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_05_M1","answer":"A","source_sha256":"f2f8ee64d7850b262a6af2492cd042fa8eb6506cde49d439360ad1a3df48fe9e","source_name":"croissant","mode":"M1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_05_V1","answer":"A","source_sha256":"f2f8ee64d7850b262a6af2492cd042fa8eb6506cde49d439360ad1a3df48fe9e","source_name":"croissant","mode":"V1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_05_A1","answer":"A","source_sha256":"f2f8ee64d7850b262a6af2492cd042fa8eb6506cde49d439360ad1a3df48fe9e","source_name":"croissant","mode":"A1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_06_M1","answer":"B","source_sha256":"da46fd63ab9d1f1a57ea0ef022c8ecea6d9651810975e1f4723b0047b1ffee4d","source_name":"barrel","mode":"M1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_06_V1","answer":"B","source_sha256":"da46fd63ab9d1f1a57ea0ef022c8ecea6d9651810975e1f4723b0047b1ffee4d","source_name":"barrel","mode":"V1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_06_A1","answer":"B","source_sha256":"da46fd63ab9d1f1a57ea0ef022c8ecea6d9651810975e1f4723b0047b1ffee4d","source_name":"barrel","mode":"A1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_07_M1","answer":"B","source_sha256":"a6253df726c1eba7cbaddf7e31cd5a4adfac31309894bf647e4b803d9d75c275","source_name":"workbench-anvil","mode":"M1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_07_V1","answer":"B","source_sha256":"a6253df726c1eba7cbaddf7e31cd5a4adfac31309894bf647e4b803d9d75c275","source_name":"workbench-anvil","mode":"V1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_07_A1","answer":"B","source_sha256":"a6253df726c1eba7cbaddf7e31cd5a4adfac31309894bf647e4b803d9d75c275","source_name":"workbench-anvil","mode":"A1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_08_M1","answer":"F","source_sha256":"4729503b0eb8522925a81279bb58f30e13d1c2309e1a9498ef08e801c279b962","source_name":"bowl-broth","mode":"M1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_08_V1","answer":"F","source_sha256":"4729503b0eb8522925a81279bb58f30e13d1c2309e1a9498ef08e801c279b962","source_name":"bowl-broth","mode":"V1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_08_A1","answer":"F","source_sha256":"4729503b0eb8522925a81279bb58f30e13d1c2309e1a9498ef08e801c279b962","source_name":"bowl-broth","mode":"A1","relation":"mirror the candidate across the YZ plane, then rotate 90 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_09_M1","answer":"E","source_sha256":"514b5c62592aab03d8ea566c76beb79d6568aa5b9775ba3b30d568fa8b0c482a","source_name":"cog-b","mode":"M1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_09_V1","answer":"E","source_sha256":"514b5c62592aab03d8ea566c76beb79d6568aa5b9775ba3b30d568fa8b0c482a","source_name":"cog-b","mode":"V1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_09_A1","answer":"E","source_sha256":"514b5c62592aab03d8ea566c76beb79d6568aa5b9775ba3b30d568fa8b0c482a","source_name":"cog-b","mode":"A1","relation":"mirror the candidate across the YZ plane, then rotate 180 degrees about +Y","kind":"mirror"}
+{"item_id":"C1_10_M1","answer":"D","source_sha256":"72562df164f5fd36670521462da8f4161cf2c4c1c889799443f0fb44532ad5db","source_name":"windmill","mode":"M1","relation":"rotate the candidate 180 degrees about +Y","kind":"pose"}
+{"item_id":"C1_10_V1","answer":"D","source_sha256":"72562df164f5fd36670521462da8f4161cf2c4c1c889799443f0fb44532ad5db","source_name":"windmill","mode":"V1","relation":"rotate the candidate 180 degrees about +Y","kind":"pose"}
+{"item_id":"C1_10_A1","answer":"D","source_sha256":"72562df164f5fd36670521462da8f4161cf2c4c1c889799443f0fb44532ad5db","source_name":"windmill","mode":"A1","relation":"rotate the candidate 180 degrees about +Y","kind":"pose"}
+{"item_id":"C1_11_M1","answer":"C","source_sha256":"e9ff06ead9d9b14eddd7bf40fa20e31b898fde2d59ade940eebe60685d335f6d","source_name":"light-curved","mode":"M1","relation":"rotate the candidate 90 degrees about +Z","kind":"pose"}
+{"item_id":"C1_11_V1","answer":"C","source_sha256":"e9ff06ead9d9b14eddd7bf40fa20e31b898fde2d59ade940eebe60685d335f6d","source_name":"light-curved","mode":"V1","relation":"rotate the candidate 90 degrees about +Z","kind":"pose"}
+{"item_id":"C1_11_A1","answer":"C","source_sha256":"e9ff06ead9d9b14eddd7bf40fa20e31b898fde2d59ade940eebe60685d335f6d","source_name":"light-curved","mode":"A1","relation":"rotate the candidate 90 degrees about +Z","kind":"pose"}
+{"item_id":"C1_12_M1","answer":"A","source_sha256":"7b56dbca534da55786d6978b12dd8fd3e9c3746b4a89c5f99d4274e3e12ec498","source_name":"sign-highway-detailed","mode":"M1","relation":"rotate the candidate 180 degrees about +X","kind":"pose"}
+{"item_id":"C1_12_V1","answer":"A","source_sha256":"7b56dbca534da55786d6978b12dd8fd3e9c3746b4a89c5f99d4274e3e12ec498","source_name":"sign-highway-detailed","mode":"V1","relation":"rotate the candidate 180 degrees about +X","kind":"pose"}
+{"item_id":"C1_12_A1","answer":"A","source_sha256":"7b56dbca534da55786d6978b12dd8fd3e9c3746b4a89c5f99d4274e3e12ec498","source_name":"sign-highway-detailed","mode":"A1","relation":"rotate the candidate 180 degrees about +X","kind":"pose"}
+{"item_id":"C1_13_M1","answer":"D","source_sha256":"ff76555bf6eff977dddaa9028db4f44e88e7f158f2c47d596051a20fa03ddb07","source_name":"light-curved-double","mode":"M1","relation":"rotate the candidate 90 degrees about +Y","kind":"pose"}
+{"item_id":"C1_13_V1","answer":"D","source_sha256":"ff76555bf6eff977dddaa9028db4f44e88e7f158f2c47d596051a20fa03ddb07","source_name":"light-curved-double","mode":"V1","relation":"rotate the candidate 90 degrees about +Y","kind":"pose"}
+{"item_id":"C1_13_A1","answer":"D","source_sha256":"ff76555bf6eff977dddaa9028db4f44e88e7f158f2c47d596051a20fa03ddb07","source_name":"light-curved-double","mode":"A1","relation":"rotate the candidate 90 degrees about +Y","kind":"pose"}
+{"item_id":"C1_14_M1","answer":"A","source_sha256":"20abb2420f0215c59694287207b7a6324114552b9f59846ab2a2673e3a7c1147","source_name":"tool-shovel","mode":"M1","relation":"rotate the candidate 180 degrees about +Z","kind":"pose"}
+{"item_id":"C1_14_V1","answer":"A","source_sha256":"20abb2420f0215c59694287207b7a6324114552b9f59846ab2a2673e3a7c1147","source_name":"tool-shovel","mode":"V1","relation":"rotate the candidate 180 degrees about +Z","kind":"pose"}
+{"item_id":"C1_14_A1","answer":"A","source_sha256":"20abb2420f0215c59694287207b7a6324114552b9f59846ab2a2673e3a7c1147","source_name":"tool-shovel","mode":"A1","relation":"rotate the candidate 180 degrees about +Z","kind":"pose"}
+{"item_id":"C1_15_M1","answer":"D","source_sha256":"ae8b3335ad034a104d314c95ecbfd0b3521ccfe76812a5b63ad41018f80cee87","source_name":"fence-door-rotate","mode":"M1","relation":"rotate the candidate 180 degrees about +Z","kind":"pose"}
+{"item_id":"C1_15_V1","answer":"D","source_sha256":"ae8b3335ad034a104d314c95ecbfd0b3521ccfe76812a5b63ad41018f80cee87","source_name":"fence-door-rotate","mode":"V1","relation":"rotate the candidate 180 degrees about +Z","kind":"pose"}
+{"item_id":"C1_15_A1","answer":"D","source_sha256":"ae8b3335ad034a104d314c95ecbfd0b3521ccfe76812a5b63ad41018f80cee87","source_name":"fence-door-rotate","mode":"A1","relation":"rotate the candidate 180 degrees about +Z","kind":"pose"}
+{"item_id":"C1_16_M1","answer":"C","source_sha256":"67c90aa8bef35b8886d6b67c0c4c3249556e28176c893d451b95cd83a156908c","source_name":"banana","mode":"M1","relation":"rotate the candidate 90 degrees about +Z","kind":"pose"}
+{"item_id":"C1_16_V1","answer":"C","source_sha256":"67c90aa8bef35b8886d6b67c0c4c3249556e28176c893d451b95cd83a156908c","source_name":"banana","mode":"V1","relation":"rotate the candidate 90 degrees about +Z","kind":"pose"}
+{"item_id":"C1_16_A1","answer":"C","source_sha256":"67c90aa8bef35b8886d6b67c0c4c3249556e28176c893d451b95cd83a156908c","source_name":"banana","mode":"A1","relation":"rotate the candidate 90 degrees about +Z","kind":"pose"}
+{"item_id":"C1_17_M1","answer":"C","source_sha256":"c80cba545977536bb68e0595372dd32f591047395484deee281cfadd0727cc16","source_name":"structure-yellow-high","mode":"M1","relation":"rotate the candidate 90 degrees about +Y","kind":"pose"}
+{"item_id":"C1_17_V1","answer":"C","source_sha256":"c80cba545977536bb68e0595372dd32f591047395484deee281cfadd0727cc16","source_name":"structure-yellow-high","mode":"V1","relation":"rotate the candidate 90 degrees about +Y","kind":"pose"}
+{"item_id":"C1_17_A1","answer":"C","source_sha256":"c80cba545977536bb68e0595372dd32f591047395484deee281cfadd0727cc16","source_name":"structure-yellow-high","mode":"A1","relation":"rotate the candidate 90 degrees about +Y","kind":"pose"}
+{"item_id":"C1_18_M1","answer":"D","source_sha256":"ec911d8b3bd041ff46d5f5b21a04c2e1bcd006c51262866da94dc24a2c21e41c","source_name":"wall-window-round","mode":"M1","relation":"rotate the candidate 270 degrees about +Y","kind":"pose"}
+{"item_id":"C1_18_V1","answer":"D","source_sha256":"ec911d8b3bd041ff46d5f5b21a04c2e1bcd006c51262866da94dc24a2c21e41c","source_name":"wall-window-round","mode":"V1","relation":"rotate the candidate 270 degrees about +Y","kind":"pose"}
+{"item_id":"C1_18_A1","answer":"D","source_sha256":"ec911d8b3bd041ff46d5f5b21a04c2e1bcd006c51262866da94dc24a2c21e41c","source_name":"wall-window-round","mode":"A1","relation":"rotate the candidate 270 degrees about +Y","kind":"pose"}
+{"item_id":"C2_G1_N01_M1","source_item_id":"G1_N01","subclass":"G1","mode":"M1","type":"open_generation","rubric_source":"G1_N01"}
+{"item_id":"C2_G1_N01_V1","source_item_id":"G1_N01","subclass":"G1","mode":"V1","type":"open_generation","rubric_source":"G1_N01"}
+{"item_id":"C2_G1_N01_A1","source_item_id":"G1_N01","subclass":"G1","mode":"A1","type":"open_generation","rubric_source":"G1_N01"}
+{"item_id":"C2_G1_N17_M1","source_item_id":"G1_N17","subclass":"G1","mode":"M1","type":"open_generation","rubric_source":"G1_N17"}
+{"item_id":"C2_G1_N17_V1","source_item_id":"G1_N17","subclass":"G1","mode":"V1","type":"open_generation","rubric_source":"G1_N17"}
+{"item_id":"C2_G1_N17_A1","source_item_id":"G1_N17","subclass":"G1","mode":"A1","type":"open_generation","rubric_source":"G1_N17"}
+{"item_id":"C2_G1_N33_M1","source_item_id":"G1_N33","subclass":"G1","mode":"M1","type":"open_generation","rubric_source":"G1_N33"}
+{"item_id":"C2_G1_N33_V1","source_item_id":"G1_N33","subclass":"G1","mode":"V1","type":"open_generation","rubric_source":"G1_N33"}
+{"item_id":"C2_G1_N33_A1","source_item_id":"G1_N33","subclass":"G1","mode":"A1","type":"open_generation","rubric_source":"G1_N33"}
+{"item_id":"C2_G1_N49_M1","source_item_id":"G1_N49","subclass":"G1","mode":"M1","type":"open_generation","rubric_source":"G1_N49"}
+{"item_id":"C2_G1_N49_V1","source_item_id":"G1_N49","subclass":"G1","mode":"V1","type":"open_generation","rubric_source":"G1_N49"}
+{"item_id":"C2_G1_N49_A1","source_item_id":"G1_N49","subclass":"G1","mode":"A1","type":"open_generation","rubric_source":"G1_N49"}
+{"item_id":"C2_G2_N01_M1","source_item_id":"G2_N01","subclass":"G2","mode":"M1","type":"open_generation","rubric_source":"G2_N01"}
+{"item_id":"C2_G2_N01_V1","source_item_id":"G2_N01","subclass":"G2","mode":"V1","type":"open_generation","rubric_source":"G2_N01"}
+{"item_id":"C2_G2_N01_A1","source_item_id":"G2_N01","subclass":"G2","mode":"A1","type":"open_generation","rubric_source":"G2_N01"}
+{"item_id":"C2_G2_N18_M1","source_item_id":"G2_N18","subclass":"G2","mode":"M1","type":"open_generation","rubric_source":"G2_N18"}
+{"item_id":"C2_G2_N18_V1","source_item_id":"G2_N18","subclass":"G2","mode":"V1","type":"open_generation","rubric_source":"G2_N18"}
+{"item_id":"C2_G2_N18_A1","source_item_id":"G2_N18","subclass":"G2","mode":"A1","type":"open_generation","rubric_source":"G2_N18"}
+{"item_id":"C2_G2_N35_M1","source_item_id":"G2_N35","subclass":"G2","mode":"M1","type":"open_generation","rubric_source":"G2_N35"}
+{"item_id":"C2_G2_N35_V1","source_item_id":"G2_N35","subclass":"G2","mode":"V1","type":"open_generation","rubric_source":"G2_N35"}
+{"item_id":"C2_G2_N35_A1","source_item_id":"G2_N35","subclass":"G2","mode":"A1","type":"open_generation","rubric_source":"G2_N35"}
+{"item_id":"C2_G2_N52_M1","source_item_id":"G2_N52","subclass":"G2","mode":"M1","type":"open_generation","rubric_source":"G2_N52"}
+{"item_id":"C2_G2_N52_V1","source_item_id":"G2_N52","subclass":"G2","mode":"V1","type":"open_generation","rubric_source":"G2_N52"}
+{"item_id":"C2_G2_N52_A1","source_item_id":"G2_N52","subclass":"G2","mode":"A1","type":"open_generation","rubric_source":"G2_N52"}
+{"item_id":"C2_G3_N01_M1","source_item_id":"G3_N01","subclass":"G3","mode":"M1","type":"open_generation","rubric_source":"G3_N01"}
+{"item_id":"C2_G3_N01_V1","source_item_id":"G3_N01","subclass":"G3","mode":"V1","type":"open_generation","rubric_source":"G3_N01"}
+{"item_id":"C2_G3_N01_A1","source_item_id":"G3_N01","subclass":"G3","mode":"A1","type":"open_generation","rubric_source":"G3_N01"}
+{"item_id":"C2_G3_N16_M1","source_item_id":"G3_N16","subclass":"G3","mode":"M1","type":"open_generation","rubric_source":"G3_N16"}
+{"item_id":"C2_G3_N16_V1","source_item_id":"G3_N16","subclass":"G3","mode":"V1","type":"open_generation","rubric_source":"G3_N16"}
+{"item_id":"C2_G3_N16_A1","source_item_id":"G3_N16","subclass":"G3","mode":"A1","type":"open_generation","rubric_source":"G3_N16"}
+{"item_id":"C2_G3_N31_M1","source_item_id":"G3_N31","subclass":"G3","mode":"M1","type":"open_generation","rubric_source":"G3_N31"}
+{"item_id":"C2_G3_N31_V1","source_item_id":"G3_N31","subclass":"G3","mode":"V1","type":"open_generation","rubric_source":"G3_N31"}
+{"item_id":"C2_G3_N31_A1","source_item_id":"G3_N31","subclass":"G3","mode":"A1","type":"open_generation","rubric_source":"G3_N31"}
+{"item_id":"C2_G3_N46_M1","source_item_id":"G3_N46","subclass":"G3","mode":"M1","type":"open_generation","rubric_source":"G3_N46"}
+{"item_id":"C2_G3_N46_V1","source_item_id":"G3_N46","subclass":"G3","mode":"V1","type":"open_generation","rubric_source":"G3_N46"}
+{"item_id":"C2_G3_N46_A1","source_item_id":"G3_N46","subclass":"G3","mode":"A1","type":"open_generation","rubric_source":"G3_N46"}

@@ -1,0 +1,21 @@
+{
+  "version": "v1.7.1",
+  "records": 1265,
+  "pillar_counts": {
+    "U": 410,
+    "G": 216,
+    "E": 351,
+    "T": 288
+  },
+  "source_counts": {
+    "core130_v2_2": 107,
+    "formal_batch": 499,
+    "verified_pilots": 54,
+    "g_pillar_expansion_design": 196,
+    "phase5b_remediated": 274,
+    "u1_native_recognition_v1_7": 135
+  },
+  "g_rubrics": 216,
+  "c2_rubric_refs": 36,
+  "e_t_truth_sources": 639
+}
