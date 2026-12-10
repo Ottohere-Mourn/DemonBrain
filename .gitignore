@@ -1,0 +1,37 @@
+# Private answer/truth sidecars and credentials
+private_truth/
+**/private_truth/
+.env
+.env.*
+*.local.yaml
+*.local.yml
+configs/*.local.*
+
+# Runs, outputs, caches, and machine-specific assets
+runs/
+outputs/
+cache/
+.cache/
+**/.cache/
+*.bundle
+*truth*.json
+*truth*.jsonl
+*truth*.json.gz
+*rubric*.json
+*rubric*.jsonl
+*answer*.json
+*answer*.jsonl
+local_viewer*/
+**/local_viewer*/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.log
+*.sqlite
+*.db
+*.tmp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db

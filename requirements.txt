@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+Pillow>=10
+requests>=2.31
+trimesh>=4.0
+tiktoken>=0.7
+PyYAML>=6.0

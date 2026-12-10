@@ -1,0 +1,21 @@
+models:
+  gpt-6.2-astra:
+    base_url: https://api.example.com/v1
+    base_url_env: GPT62_ASTRA_BASE_URL
+    model_id: gpt-6.2-astra
+    api_key_env: GPT62_ASTRA_API_KEY
+    context_limit: 131072
+  claude-5.1-fable:
+    base_url: https://api.example.com/v1
+    base_url_env: CLAUDE_FABLE_BASE_URL
+    model_id: REPLACE_WITH_PROVIDER_MODEL_ID
+    model_id_env: CLAUDE_FABLE_MODEL_ID
+    api_key_env: CLAUDE_FABLE_API_KEY
+    context_limit: 131072
+  kimi-3.1-pro:
+    base_url: https://api.example.com/v1
+    base_url_env: KIMI_PRO_BASE_URL
+    model_id: REPLACE_WITH_PROVIDER_MODEL_ID
+    model_id_env: KIMI_PRO_MODEL_ID
+    api_key_env: KIMI_PRO_API_KEY
+    context_limit: 131072
