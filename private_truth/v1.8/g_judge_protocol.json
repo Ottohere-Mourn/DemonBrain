@@ -1,0 +1,27 @@
+{
+  "stage1_preflight": {
+    "M1": {
+      "max_faces": 550
+    },
+    "V1": {
+      "allowed_resolution": [
+        16,
+        20,
+        24,
+        32
+      ],
+      "max_occupied_voxels": 1500
+    },
+    "A1": {
+      "min_gaussians": 20,
+      "max_gaussians": 550
+    },
+    "all_modes": {
+      "max_abs_world_extent": 1.5,
+      "minimum_span_per_axis_exclusive": 0.02
+    }
+  },
+  "judge_system_prompt": "You are a strict visual evaluator. Use only the rendered four views and rubric. Return a JSON object with integer c1..c5 in 0..2, total in 0..10, and brief_reason.",
+  "judge_user_payload": "Provide the item-specific rubric text and a four-view Z-buffer image with Front (+Z), Right (+X), Top (+Y), and Oblique Isometric panels. Score each criterion from 0 to 2 and return JSON only.",
+  "score_scale": "Rubric total 0..10; evaluator may report percentage as total * 10."
+}

@@ -1,0 +1,37 @@
+{
+  "version": "1.8",
+  "item_count": 1078,
+  "pillar_counts": {
+    "U": 223,
+    "G": 216,
+    "E": 351,
+    "T": 288
+  },
+  "subclass_counts": {
+    "U3": 55,
+    "G1": 72,
+    "G2": 72,
+    "G3": 72,
+    "E1": 113,
+    "E3": 83,
+    "E4": 155,
+    "T1": 156,
+    "T2": 24,
+    "T3": 108,
+    "U1": 108,
+    "U2": 60
+  },
+  "modality_counts": {
+    "M1": 510,
+    "V1": 371,
+    "A1": 197
+  },
+  "prompt_sha256": "8b0f0b76f80e4c281e8807fce9d9bffadeb57c2c41b9945f0db741afb9ec1af3",
+  "manifest_sha256": "26b59fdcb644d170ba1c0232cf9a8a6140e9106ebbea0ad4d17e002b7b465ea7",
+  "u_increment_sha256": "added9e358421edd40eb8794fa6f14b98dd281f3484fa3b44c79abdccfdb7e09",
+  "truth_count": 1078,
+  "truth_sha256": "f766bd0a3fe07b3954a2b65c652af19b0442b01a0e69129c707e39803128fddd",
+  "g_rubric_count": 216,
+  "g_rubric_sha256": "7de2911d817e2a83a8bfb9a01ec1f41ccc80f5ab1916023c667e846f62d2420f",
+  "images_in_requests": 0
+}

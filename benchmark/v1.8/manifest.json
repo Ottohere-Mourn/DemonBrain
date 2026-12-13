@@ -1,0 +1,41 @@
+{
+  "release_id": "demonbrain-pureblind-1078-v1_8",
+  "version": "1.8",
+  "item_count": 1078,
+  "image_count": 0,
+  "prompts_sha256": "8b0f0b76f80e4c281e8807fce9d9bffadeb57c2c41b9945f0db741afb9ec1af3",
+  "manifest_sha256": "26b59fdcb644d170ba1c0232cf9a8a6140e9106ebbea0ad4d17e002b7b465ea7",
+  "u_increment_sha256": "added9e358421edd40eb8794fa6f14b98dd281f3484fa3b44c79abdccfdb7e09",
+  "pillar_counts": {
+    "U": 223,
+    "G": 216,
+    "E": 351,
+    "T": 288
+  },
+  "subclass_counts": {
+    "U3": 55,
+    "G1": 72,
+    "G2": 72,
+    "G3": 72,
+    "E1": 113,
+    "E3": 83,
+    "E4": 155,
+    "T1": 156,
+    "T2": 24,
+    "T3": 108,
+    "U1": 108,
+    "U2": 60
+  },
+  "modality_counts": {
+    "M1": 510,
+    "V1": 371,
+    "A1": 197
+  },
+  "u_increment_count": 223,
+  "max_input_tokens": {
+    "o200k_base": {
+      "max_tokens": 81852,
+      "item_id": "U3_13"
+    }
+  }
+}
