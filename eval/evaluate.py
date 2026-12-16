@@ -146,8 +146,85 @@ def load_yaml(path: Path) -> dict:
     return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
 
 
-def call_g_judge(model_alias: str, profiles_path: Path | None, rubric: str, image_path: Path, item_id: str) -> dict:
-    """Optional OpenAI-compatible image judge; never called unless requested."""
+def load_local_env_file():
+    """Load ignored local .env values without echoing them; existing process vars win."""
+    path = ROOT / ".env"
+    if not path.is_file():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("export "):
+            line = line[7:].strip()
+        if "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip().strip("\"'"))
+
+
+def _extract_judge_object(choice: dict) -> dict:
+    """Accept a complete JSON score object despite harmless wrappers; never repair missing fields."""
+    message = choice.get("message") or {}
+    content = message.get("content")
+    if isinstance(content, list):
+        content = "\n".join(str(part.get("text", "")) for part in content if isinstance(part, dict))
+    if not isinstance(content, str):
+        content = ""
+    content = re.sub(r"<think>.*?</think>", "", content, flags=re.I | re.S).strip()
+    if not content:
+        raise ValueError(
+            "Judge returned empty final content; "
+            f"finish_reason={choice.get('finish_reason')!r}; message_fields={sorted(message.keys())}"
+        )
+    # First accept a plain JSON object or a whole fenced JSON object.
+    candidates = [content]
+    fenced = re.fullmatch(r"```(?:json)?\s*(.*?)\s*```", content, flags=re.I | re.S)
+    if fenced:
+        candidates.insert(0, fenced.group(1).strip())
+    for candidate in candidates:
+        try:
+            value = json.loads(candidate)
+            if isinstance(value, dict):
+                return value
+        except (json.JSONDecodeError, TypeError):
+            pass
+    # Allow short explanatory text around one complete JSON object, with quote-aware brace matching.
+    start = content.find("{")
+    if start >= 0:
+        depth = 0
+        quoted = False
+        escaped = False
+        for i in range(start, len(content)):
+            ch = content[i]
+            if quoted:
+                if escaped:
+                    escaped = False
+                elif ch == "\\":
+                    escaped = True
+                elif ch == '"':
+                    quoted = False
+            else:
+                if ch == '"':
+                    quoted = True
+                elif ch == "{":
+                    depth += 1
+                elif ch == "}":
+                    depth -= 1
+                    if depth == 0:
+                        value = json.loads(content[start:i + 1])
+                        if isinstance(value, dict):
+                            return value
+                        break
+    raise ValueError(
+        "Judge final content has no complete JSON object; "
+        f"finish_reason={choice.get('finish_reason')!r}; content_chars={len(content)}"
+    )
+
+
+def call_g_judge(model_alias: str, profiles_path: Path | None, rubric: str, image_path: Path, item_id: str,
+                 protocol_path: Path | None = None, cache_path: Path | None = None) -> dict:
+    """Optional OpenAI-compatible image judge with durable per-item response caching."""
     import requests
 
     profile = {}
@@ -160,9 +237,20 @@ def call_g_judge(model_alias: str, profiles_path: Path | None, rubric: str, imag
     model = (os.getenv(profile.get("model_id_env", ""), "") if profile.get("model_id_env") else "") or profile.get("model_id") or model_alias
     if not base or not key:
         raise RuntimeError("G judge requested but credentials are absent; configure --profiles or OPENAI_BASE_URL/OPENAI_API_KEY")
-    protocol_path = ROOT / "private_truth" / "v1.7.1" / "g_judge_protocol.json"
-    protocol = json.loads(protocol_path.read_text(encoding="utf-8")) if protocol_path.exists() else {}
-    image_data = base64.b64encode(image_path.read_bytes()).decode("ascii")
+    protocol = json.loads(protocol_path.read_text(encoding="utf-8")) if protocol_path and protocol_path.is_file() else {}
+    image_bytes = image_path.read_bytes()
+    cache_key = hashlib.sha256(model.encode() + b"\0" + rubric.encode() + b"\0" + image_bytes +
+                               json.dumps(protocol, sort_keys=True).encode()).hexdigest()
+    if cache_path and cache_path.is_file():
+        try:
+            cached = json.loads(cache_path.read_text(encoding="utf-8"))
+            if cached.get("cache_key") == cache_key:
+                cached["api_calls"] = 0
+                cached["judge_cache_hit"] = True
+                return cached
+        except (OSError, ValueError):
+            pass
+    image_data = base64.b64encode(image_bytes).decode("ascii")
     body = {
         "model": model, "temperature": 0, "max_tokens": 512,
         "response_format": {"type": "json_object"},
@@ -174,32 +262,72 @@ def call_g_judge(model_alias: str, profiles_path: Path | None, rubric: str, imag
             ]},
         ],
     }
-    response = requests.post(base.rstrip("/") + "/chat/completions", headers={"Authorization": "Bearer " + key}, json=body, timeout=(30, 300))
+    base_path = base.rstrip("/")
+    endpoint = base_path + ("/chat/completions" if base_path.endswith("/v1") else "/v1/chat/completions")
+    response = requests.post(endpoint, headers={"Authorization": "Bearer " + key}, json=body, timeout=(30, 300))
     response.raise_for_status()
-    data = response.json()
-    parsed = json.loads(data["choices"][0]["message"]["content"])
-    scores = [int(parsed[f"c{i}"]) for i in range(1, 6)]
-    if any(score not in (0, 1, 2) for score in scores):
-        raise ValueError("G judge scores must each be integers from 0 to 2")
+    try:
+        data = response.json()
+    except ValueError as exc:
+        preview = response.content[:120].decode("utf-8", errors="replace").replace("\n", " ").replace("\r", " ")
+        preview = re.sub(r"(?i)(bearer\s+)[A-Za-z0-9._~+/-]+=*", r"\1[REDACTED]", preview)
+        preview = re.sub(r"(?i)sk-[A-Za-z0-9_-]{8,}", "sk-[REDACTED]", preview)
+        raise RuntimeError(
+            "G judge returned non-JSON success response; "
+            f"http_status={response.status_code}; content_type={response.headers.get('Content-Type', '')!r}; "
+            f"body_bytes={len(response.content)}; prefix={preview!r}"
+        ) from exc
+    choices = data.get("choices") or []
+    if not choices:
+        raise ValueError("Judge response has no choices")
+    parsed = _extract_judge_object(choices[0])
+    scores = [parsed.get(f"c{i}") for i in range(1, 6)]
+    if any(type(score) is not int or score not in (0, 1, 2) for score in scores):
+        raise ValueError("G judge scores must each be integer 0, 1, or 2")
     total = sum(scores)
     if "total" in parsed and int(parsed["total"]) != total:
         raise ValueError("G judge total disagrees with c1..c5")
-    return {"item_id": item_id, "judge_model": model, "criterion_scores": scores, "rubric_total_0_10": total,
-            "score": total * 10.0, "judge_reason": parsed.get("brief_reason", ""), "usage": data.get("usage"), "api_calls": 1}
+    result = {"item_id": item_id, "judge_model": model, "criterion_scores": scores, "rubric_total_0_10": total,
+              "score": total * 10.0, "judge_reason": parsed.get("brief_reason", ""), "usage": data.get("usage"),
+              "api_calls": 1, "judge_cache_hit": False, "cache_key": cache_key}
+    if cache_path:
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        temp = cache_path.with_suffix(cache_path.suffix + ".tmp")
+        temp.write_text(json.dumps(result, ensure_ascii=False) + "\n", encoding="utf-8")
+        temp.replace(cache_path)
+    return result
 
 
 def score_one(row: dict, manifest: dict, truth: dict, answer: str, result_dir: Path,
               rubric_map: dict[str, dict] | None = None, g_judge_model: str | None = None,
-              profiles: Path | None = None) -> dict:
+              profiles: Path | None = None, judge_protocol: Path | None = None,
+              judge_cache_root: Path | None = None) -> dict:
     t = truth[row["item_id"]]
     entry = manifest.get(row["item_id"], {})
     sub = entry.get("subclass", t.get("subclass", "?"))
     pillar = entry.get("pillar", t.get("pillar", sub[:1]))
     mode = t.get("mode", entry.get("mode", entry.get("primitive", "?")))
     raw = strip_reasoning(answer)
+    # For geometry tasks, models often put analysis first and the final payload
+    # in a Markdown fence. Score the last fenced payload, not preceding prose.
+    if pillar in ("E", "T"):
+        fences = re.findall(r"```(?:[a-zA-Z0-9_-]+)?\s*([\s\S]*?)```", raw)
+        if fences:
+            raw = strip_reasoning(fences[-1]).strip()
+        elif raw.lstrip().startswith("```"):
+            raw = strip_reasoning(re.sub(r"^```(?:[a-zA-Z0-9_-]+)?\s*", "", raw)).strip()
     if pillar == "U":
         from eval.scorers.pillar_u import score
-        return {"item_id": row["item_id"], "pillar": pillar, "subclass": sub, "mode": mode, **score(raw, t.get("answer", ""))}
+        user_text = "\n".join(
+            str(part.get("text", "")) for message in row.get("request", {}).get("messages", [])
+            if message.get("role") == "user"
+            for part in (message.get("content") if isinstance(message.get("content"), list)
+                         else [{"text": message.get("content", "")}])
+            if isinstance(part, dict) and part.get("type", "text") == "text"
+        )
+        allowed = sorted(set(re.findall(r"(?m)^\s*(?:\*\*)?([A-F]|C(?:0[1-9]|[12][0-9]|3[01]|32))\s*[:.)=-]", user_text, re.I)))
+        return {"item_id": row["item_id"], "pillar": pillar, "subclass": sub, "mode": mode,
+                **score(raw, t.get("answer", ""), valid_labels=allowed or None)}
     if pillar == "G":
         from eval.scorers.pillar_g import adapt_generation_output
         from eval.scorers.g_renderer import preflight, render_four_view
@@ -209,19 +337,30 @@ def score_one(row: dict, manifest: dict, truth: dict, answer: str, result_dir: P
             obj = adapt_generation_output(raw, mode)
             pf = preflight(obj, mode)
             render_four_view(obj, mode, image_path)
-            result = {"item_id": row["item_id"], "pillar": "G", "subclass": sub, "mode": mode,
-                      "parse_valid": True, "stage1_valid": True, "stage1": pf.__dict__,
-                      "rendered_four_view": str(image_path), "score": None, "note": "Stage-1 only; no visual Judge was requested."}
-            if g_judge_model:
-                rubric = (rubric_map or {}).get(row["item_id"], {}).get("rubric")
-                if not rubric:
-                    raise ValueError("missing per-item G rubric")
-                result.update(call_g_judge(g_judge_model, profiles, rubric, image_path, row["item_id"]))
-            return result
         except Exception as exc:
             return {"item_id": row["item_id"], "pillar": "G", "subclass": sub, "mode": mode,
                     "parse_valid": False, "stage1_valid": False, "score": 0.0,
                     "parse_error": type(exc).__name__ + ": " + str(exc)}
+        result = {"item_id": row["item_id"], "pillar": "G", "subclass": sub, "mode": mode,
+                  "parse_valid": True, "stage1_valid": True, "stage1": pf.__dict__,
+                  "rendered_four_view": str(image_path), "score": None, "api_calls": 0,
+                  "note": "Stage-1 only; no visual Judge was requested."}
+        if g_judge_model:
+            rubric = (rubric_map or {}).get(row["item_id"], {}).get("rubric")
+            if not rubric:
+                result["judge_error"] = "missing per-item G rubric"
+                return result
+            safe = re.sub(r"[^A-Za-z0-9_-]", "_", g_judge_model)
+            cache_path = judge_cache_root / safe / (row["item_id"] + ".json") if judge_cache_root else None
+            try:
+                judged = call_g_judge(g_judge_model, profiles, rubric, image_path, row["item_id"],
+                                      protocol_path=judge_protocol, cache_path=cache_path)
+                result.update(judged)
+            except Exception as exc:
+                result["judge_error"] = type(exc).__name__ + ": " + str(exc)
+                result["score"] = None
+                result["api_calls"] = 1
+        return result
     try:
         from eval.geometry_core.protocol import parse, validate
         obj = parse(raw, mode, role="output") if isinstance(raw, str) else validate(raw, mode, role="output")
@@ -295,13 +434,18 @@ def main() -> int:
     ap.add_argument("--profiles", type=Path, help="Local model profile YAML used only when --g-judge-model is supplied.")
     a = ap.parse_args()
     try:
-        truth = truth_map(resolve_truth(a.truth_dir, a.truth))
+        truth_path = resolve_truth(a.truth_dir, a.truth)
+        truth = truth_map(truth_path)
     except FileNotFoundError as exc:
         ap.error(str(exc))
     prompts = {x["item_id"]: x for x in read_jsonl(a.prompts)}
     manifest = {x["item_id"]: x for x in read_jsonl(a.manifest)}
-    rubric_path = a.truth_dir / "v1.7.1" / "g216_rubrics.jsonl"
+    truth_version_dir = truth_path.parent
+    rubric_path = truth_version_dir / "g216_rubrics.jsonl"
     rubrics = {x["item_id"]: x for x in read_jsonl(rubric_path)} if rubric_path.is_file() else {}
+    judge_protocol = truth_version_dir / "g_judge_protocol.json"
+    if a.g_judge_model and not a.skip_g_judge:
+        load_local_env_file()
     predictions: dict[str, dict] = {}
     duplicate_ids = []
     for row in read_jsonl(a.predictions):
@@ -316,12 +460,24 @@ def main() -> int:
     unknown = sorted(set(predictions) - set(prompts))
     unknown_truth = sorted(set(predictions) & set(prompts) - set(truth))
     selected = [iid for iid in prompts if iid in predictions and iid in truth]
-    tmp = Path(tempfile.mkdtemp(prefix="demonbrain-eval-"))
+    tmp_parent = ROOT / "outputs" / ".eval_tmp"
+    tmp_parent.mkdir(parents=True, exist_ok=True)
+    tmp_obj = tempfile.TemporaryDirectory(prefix="demonbrain-eval-", dir=tmp_parent)
+    tmp = Path(tmp_obj.name)
+    judge_alias = re.sub(r"[^A-Za-z0-9_-]", "_", a.g_judge_model or "stage1")
+    render_root = ROOT / "outputs" / "v18_batch_runs" / "g_judge_render" / judge_alias
+    judge_cache_root = ROOT / "outputs" / "v18_batch_runs" / "g_judge_cache"
     rows = []
     for iid in selected:
         pred = predictions[iid]
-        rows.append(score_one(prompts[iid], manifest, truth, extract_prediction_text(pred), tmp / iid,
-                              rubrics, a.g_judge_model if not a.skip_g_judge else None, a.profiles))
+        info = manifest.get(iid, {})
+        subclass = info.get("subclass", truth[iid].get("subclass", "?"))
+        pillar = info.get("pillar", truth[iid].get("pillar", subclass[:1]))
+        row_dir = (render_root / iid) if pillar == "G" else (tmp / iid)
+        rows.append(score_one(prompts[iid], manifest, truth, extract_prediction_text(pred), row_dir,
+                              rubrics, a.g_judge_model if not a.skip_g_judge else None, a.profiles,
+                              judge_protocol, judge_cache_root))
+    tmp_obj.cleanup()
     denominator_groups = defaultdict(int)
     for iid, info in manifest.items():
         if iid not in truth:
@@ -350,6 +506,10 @@ def main() -> int:
         "g_judge_requested": bool(a.g_judge_model and not a.skip_g_judge),
         "g_rubrics_loaded": len(rubrics),
         "api_calls": sum(int(r.get("api_calls", 0)) for r in rows),
+        "g_judge_cache_hits": sum(bool(r.get("judge_cache_hit")) for r in rows),
+        "g_judge_errors": sum(bool(r.get("judge_error")) for r in rows),
+        "g_judge_prompt_tokens": sum(int((r.get("usage") or {}).get("prompt_tokens", 0)) for r in rows),
+        "g_judge_completion_tokens": sum(int((r.get("usage") or {}).get("completion_tokens", 0)) for r in rows),
         "subset_only": a.subset_only,
         "groups": _group_summary(rows, denominator_groups, False),
     }

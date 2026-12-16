@@ -108,9 +108,75 @@ def validate_inputs(blocks, *, category=''):
         raise ProtocolError('aggregate input ceiling exceeded')
     return out
 
+def _parse_wrapped_json(text, primitive, *, role, composite):
+    """Find complete JSON geometry inside explanatory prose/fences; validate strictly."""
+    decoder=json.JSONDecoder(); found=[]
+    # Only mappings are candidates for M1/V1; A1 may also use a bare row list.
+    allow_bare_a1 = primitive == "A1"
+    for i,ch in enumerate(text):
+        if ch != "{" and not (ch == "[" and allow_bare_a1): continue
+        if ch == "[":
+            prefix = text[:i].strip()
+            if prefix and not re.search(r"\x60{3}(?:json)?\s*$", prefix, re.I): continue
+        try: value,_=decoder.raw_decode(text[i:])
+        except (json.JSONDecodeError,ValueError,RecursionError): continue
+        if not isinstance(value,(dict,list)): continue
+        try:
+            if primitive=="M1":
+                if not isinstance(value,dict) or not {"vertices","faces","colors"} <= set(value): continue
+                obj={k:value[k] for k in ("vertices","faces","colors")}
+            elif primitive=="V1":
+                if not isinstance(value,dict) or set(value)!={"resolution","occupied"}: continue
+                obj=value
+            elif primitive=="A1":
+                if isinstance(value,list): obj={"rows":value}
+                elif isinstance(value,dict) and set(value)=={"rows"}: obj=value
+                else: continue
+            else: continue
+            found.append((i,validate(obj,primitive,role=role,composite=composite)))
+        except (ProtocolError,ValueError,TypeError,KeyError,IndexError,OverflowError):
+            continue
+    return max(found,key=lambda x:x[0])[1] if found else None
+
+
+def _extract_m1_block(text, *, role, composite):
+    """Read a count-delimited M1 block even when it follows prose."""
+    lines=text.splitlines()
+    introw=re.compile(r"^\s*-?\d+(?:\s*[, ]\s*-?\d+){2}\s*$")
+    facrow=re.compile(r"^\s*-?\d+(?:\s*[, ]\s*-?\d+){5}\s*$")
+    for i,line in enumerate(lines):
+        if line.strip() not in ("M1 1","M1 2") or i+2>=len(lines): continue
+        try:
+            nvparts=lines[i+1].split(); nv=int(nvparts[1])
+            if nvparts[0]!="V" or not 3<=nv<=12000: continue
+            if not all(introw.fullmatch(x) for x in lines[i+2:i+2+nv]): continue
+            fpos=i+2+nv; fparts=lines[fpos].split(); nf=int(fparts[1])
+            if fparts[0]!="F" or nf<1: continue
+            begin=fpos+1; face_lines=[]
+            for row in lines[begin:]:
+                if not facrow.fullmatch(row): break
+                face_lines.append(row)
+                if len(face_lines)>=nf: break
+            if not face_lines: continue
+            block="\n".join(lines[i:begin+len(face_lines)])
+            return parse(block,"M1",role=role,composite=composite)
+        except (ValueError,TypeError,IndexError,ProtocolError):
+            continue
+    return None
+
+
 def parse(text, primitive, *, role='output', composite=False):
     if not isinstance(text,str) or not text.strip():
         raise ProtocolError('empty primitive')
+    # Skip arbitrary-JSON scanning for canonical count-delimited M1 responses:
+    # their coordinate arrays are line-encoded and can trigger deep JSON recursion.
+    line_m1 = primitive == "M1" and text.lstrip().splitlines()[0].strip() in ("M1 1", "M1 2")
+    if not line_m1:
+        wrapped=_parse_wrapped_json(text,primitive,role=role,composite=composite)
+        if wrapped is not None: return wrapped
+    if primitive=='M1' and not line_m1:
+        block=_extract_m1_block(text,role=role,composite=composite)
+        if block is not None: return block
     try:
         if primitive == 'V1':
             obj = json.loads(text)
