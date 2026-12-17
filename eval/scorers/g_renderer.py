@@ -203,7 +203,11 @@ def _render_view(tris: list[tuple[np.ndarray, tuple[int,int,int]]], name: str, e
     projected=verts@basis.T
     span=max(float(np.ptp(projected[:,0])),float(np.ptp(projected[:,1])),0.05)
     scale=(size*0.77)/span; center=projected[:,:2].mean(axis=0)
-    zbuf=np.full((size,size),np.inf,dtype=np.float64)
+    # ``depth_axis`` points from the scene toward the camera, so larger values
+    # are nearer.  Keep the greatest depth per pixel (the previous +inf / <
+    # pair accidentally selected the farthest surface and let back walls hide
+    # foreground geometry).
+    zbuf=np.full((size,size),-np.inf,dtype=np.float64)
     rgb=np.zeros((size,size,3),dtype=np.uint8); rgb[:]=[244,246,249]
     for pts,color in tris:
         q=pts@basis.T
@@ -220,7 +224,7 @@ def _render_view(tris: list[tuple[np.ndarray, tuple[int,int,int]]], name: str, e
         w1=((v2[1]-v0[1])*(xx-v2[0])+(v0[0]-v2[0])*(yy-v2[1]))/den
         w2=1-w0-w1; inside=(w0>=-1e-7)&(w1>=-1e-7)&(w2>=-1e-7)
         z=w0*q[0,2]+w1*q[1,2]+w2*q[2,2]
-        view=zbuf[miny:maxy+1,minx:maxx+1]; update=inside&(z<view)
+        view=zbuf[miny:maxy+1,minx:maxx+1]; update=inside&(z>view)
         if not update.any(): continue
         view[update]=z[update]
         normal=np.cross(pts[1]-pts[0],pts[2]-pts[0]); shaded=_shade(color,normal)
@@ -269,4 +273,3 @@ def judge_gpt4o(*args: Any, dry_run: bool = True, **kwargs: Any) -> dict[str, An
     if not dry_run:
         raise RuntimeError("Live GPT-4o evaluation is disabled in this offline pipeline")
     return prepare_gpt4o_judge_payload(*args, **kwargs)
-
