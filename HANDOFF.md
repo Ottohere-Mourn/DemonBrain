@@ -1,3 +1,6 @@
+> **zyk 跑本次 v1.8 主榜请先读 [infer/HANDOFF_ZYK.md](infer/HANDOFF_ZYK.md)。**
+> **唯一题单：[benchmark/v1.8/prompts.jsonl](benchmark/v1.8/prompts.jsonl)，1,078 题、k=1。**
+> **以下为旧版 v1.7.1 交接存档，请勿用于本次主榜。**
 # DemonBrain v1.7.1 首轮推理与评测交接
 
 ## 首轮目标
