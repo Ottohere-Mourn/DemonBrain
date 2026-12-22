@@ -1,0 +1,94 @@
+{
+  "arm0_freehand_baseline": {
+    "items_completed": 144,
+    "uet108_score_0_100": 26.86,
+    "uet108_n": 108,
+    "pillar_scores": {
+      "U": 22.22,
+      "E": 29.18,
+      "T": 29.18
+    },
+    "g36_stage1_valid_n": 18,
+    "overall_valid_parse_n": 60,
+    "overall_valid_parse_rate": 0.4167,
+    "avg_prompt_tokens": 11375.1,
+    "avg_completion_tokens": 46568.1,
+    "avg_reasoning_tokens": 39506.1,
+    "avg_total_tokens": 57943.2,
+    "usage_totals": {
+      "prompt_tokens": 1638008,
+      "completion_tokens": 6705810,
+      "reasoning_tokens": 5688877,
+      "total_tokens": 8343818
+    }
+  },
+  "arm1_codex_cli": {
+    "items_completed": 144,
+    "uet108_score_0_100": 32.69,
+    "uet108_n": 108,
+    "pillar_scores": {
+      "U": 22.22,
+      "E": 41.67,
+      "T": 34.17
+    },
+    "g36_stage1_valid_n": 23,
+    "overall_valid_parse_n": 68,
+    "overall_valid_parse_rate": 0.4722,
+    "avg_prompt_tokens": 137676.1,
+    "avg_completion_tokens": 8383.4,
+    "avg_reasoning_tokens": 5715.1,
+    "avg_total_tokens": 146059.5,
+    "usage_totals": {
+      "prompt_tokens": 19825359,
+      "completion_tokens": 1207216,
+      "reasoning_tokens": 822978,
+      "total_tokens": 21032575
+    }
+  },
+  "arm2_claude_code": {
+    "items_completed": 144,
+    "uet108_score_0_100": 41.54,
+    "uet108_n": 108,
+    "pillar_scores": {
+      "U": 30.56,
+      "E": 44.59,
+      "T": 49.48
+    },
+    "g36_stage1_valid_n": 27,
+    "overall_valid_parse_n": 85,
+    "overall_valid_parse_rate": 0.5903,
+    "avg_prompt_tokens": 117732.3,
+    "avg_completion_tokens": 9351.4,
+    "avg_reasoning_tokens": 6294.4,
+    "avg_total_tokens": 127083.8,
+    "usage_totals": {
+      "prompt_tokens": 16953455,
+      "completion_tokens": 1346608,
+      "reasoning_tokens": 906397,
+      "total_tokens": 18300063
+    }
+  },
+  "arm3_freehand_input4view": {
+    "items_completed": 144,
+    "uet108_score_0_100": 32.08,
+    "uet108_n": 108,
+    "pillar_scores": {
+      "U": 30.56,
+      "E": 37.39,
+      "T": 28.29
+    },
+    "g36_stage1_valid_n": 18,
+    "overall_valid_parse_n": 90,
+    "overall_valid_parse_rate": 0.625,
+    "avg_prompt_tokens": 11795.4,
+    "avg_completion_tokens": 27231.9,
+    "avg_reasoning_tokens": 19604.1,
+    "avg_total_tokens": 39027.3,
+    "usage_totals": {
+      "prompt_tokens": 1698544,
+      "completion_tokens": 3921387,
+      "reasoning_tokens": 2822989,
+      "total_tokens": 5619931
+    }
+  }
+}

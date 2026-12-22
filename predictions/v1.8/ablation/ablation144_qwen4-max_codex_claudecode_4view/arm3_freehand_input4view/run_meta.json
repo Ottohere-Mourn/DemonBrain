@@ -1,0 +1,22 @@
+{
+  "arm": "arm3_freehand_input4view",
+  "model_id": "qwen4-max",
+  "provider_model": "qwen4-max",
+  "started_at": "2026-12-22T12:27:42.698258+00:00",
+  "completed_at": "2026-12-22T13:49:54.382978+00:00",
+  "items_total": 144,
+  "items_completed": 144,
+  "uet_api_requests": 108,
+  "g_skipped_copied_from_arm0": 36,
+  "errors_this_run": 0,
+  "finish_reason_counts": {
+    "stop": 130,
+    "length": 14
+  },
+  "usage_totals": {
+    "prompt_tokens": 1698544,
+    "completion_tokens": 3921387,
+    "reasoning_tokens": 2822989,
+    "total_tokens": 5619931
+  }
+}

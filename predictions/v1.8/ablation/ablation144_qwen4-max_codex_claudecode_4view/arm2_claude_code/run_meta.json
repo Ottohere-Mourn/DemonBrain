@@ -1,0 +1,22 @@
+{
+  "arm": "arm2_claude_code",
+  "model_id": "qwen4-max",
+  "provider_model": "qwen4-max",
+  "timeout_seconds": 240,
+  "concurrency": 3,
+  "started_at": "2026-12-22T12:27:42.424364+00:00",
+  "completed_at": "2026-12-22T14:44:46.288000+00:00",
+  "items_total": 144,
+  "items_completed": 144,
+  "errors_this_run": 0,
+  "fallback_stdout_count": 53,
+  "timed_out_count": 62,
+  "total_llm_turns": 1019,
+  "total_tool_calls": 997,
+  "usage_totals": {
+    "prompt_tokens": 16953455,
+    "completion_tokens": 1346608,
+    "reasoning_tokens": 906397,
+    "total_tokens": 18300063
+  }
+}

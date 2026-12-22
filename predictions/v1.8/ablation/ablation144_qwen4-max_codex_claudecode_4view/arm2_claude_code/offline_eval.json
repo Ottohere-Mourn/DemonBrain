@@ -1,0 +1,3012 @@
+{
+  "summary": {
+    "benchmark_n": 1078,
+    "submitted_n": 144,
+    "coverage": 0.1336,
+    "unknown_prediction_ids": 0,
+    "predictions_missing_truth": 0,
+    "valid_parse_n": 85,
+    "valid_parse_rate": 0.5903,
+    "task_score_0_100": 38.3467,
+    "task_scored_n": 117,
+    "evaluated_subset_score_0_100": 38.3467,
+    "full_1265_score_0_100": null,
+    "unsubmitted_count": 934,
+    "g_stage1_valid_n": 27,
+    "g_judge_requested": false,
+    "g_rubrics_loaded": 216,
+    "api_calls": 0,
+    "g_judge_cache_hits": 0,
+    "g_judge_errors": 0,
+    "g_judge_prompt_tokens": 0,
+    "g_judge_completion_tokens": 0,
+    "subset_only": true,
+    "groups": {
+      "E/E1/A1": {
+        "benchmark_n": 42,
+        "submitted_n": 5,
+        "valid_parse_n": 4,
+        "valid_parse_rate": 0.8,
+        "task_score_0_100": 80.0,
+        "task_scored_n": 5,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E1/M1": {
+        "benchmark_n": 51,
+        "submitted_n": 5,
+        "valid_parse_n": 5,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": 81.0311,
+        "task_scored_n": 5,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E1/V1": {
+        "benchmark_n": 20,
+        "submitted_n": 2,
+        "valid_parse_n": 1,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 2,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E3/A1": {
+        "benchmark_n": 4,
+        "submitted_n": 1,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 1,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E3/M1": {
+        "benchmark_n": 76,
+        "submitted_n": 11,
+        "valid_parse_n": 2,
+        "valid_parse_rate": 0.1818,
+        "task_score_0_100": 18.1818,
+        "task_scored_n": 11,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E3/V1": {
+        "benchmark_n": 3,
+        "submitted_n": 0,
+        "valid_parse_n": 0,
+        "valid_parse_rate": null,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E4/A1": {
+        "benchmark_n": 3,
+        "submitted_n": 0,
+        "valid_parse_n": 0,
+        "valid_parse_rate": null,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E4/M1": {
+        "benchmark_n": 4,
+        "submitted_n": 0,
+        "valid_parse_n": 0,
+        "valid_parse_rate": null,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E4/V1": {
+        "benchmark_n": 148,
+        "submitted_n": 12,
+        "valid_parse_n": 6,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 50.0,
+        "task_scored_n": 12,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "G/G1/A1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 1,
+        "valid_parse_rate": 0.25,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 3,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 1
+      },
+      "G/G1/M1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 4,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 4
+      },
+      "G/G1/V1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 4,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 4
+      },
+      "G/G2/A1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 2,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 2,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 2
+      },
+      "G/G2/M1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 4,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 4
+      },
+      "G/G2/V1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 2,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 2,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 2
+      },
+      "G/G3/A1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 2,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 2,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 2
+      },
+      "G/G3/M1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 4,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 4
+      },
+      "G/G3/V1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 4,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 4
+      },
+      "T/T1/A1": {
+        "benchmark_n": 13,
+        "submitted_n": 1,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 1,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T1/M1": {
+        "benchmark_n": 76,
+        "submitted_n": 6,
+        "valid_parse_n": 5,
+        "valid_parse_rate": 0.8333,
+        "task_score_0_100": 29.5004,
+        "task_scored_n": 6,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T1/V1": {
+        "benchmark_n": 67,
+        "submitted_n": 5,
+        "valid_parse_n": 5,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": 97.0775,
+        "task_scored_n": 5,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T2/A1": {
+        "benchmark_n": 4,
+        "submitted_n": 2,
+        "valid_parse_n": 1,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 50.0,
+        "task_scored_n": 2,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T2/M1": {
+        "benchmark_n": 18,
+        "submitted_n": 9,
+        "valid_parse_n": 9,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": 99.9378,
+        "task_scored_n": 9,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T2/V1": {
+        "benchmark_n": 2,
+        "submitted_n": 1,
+        "valid_parse_n": 1,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": 25.0,
+        "task_scored_n": 1,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T3/A1": {
+        "benchmark_n": 22,
+        "submitted_n": 3,
+        "valid_parse_n": 1,
+        "valid_parse_rate": 0.3333,
+        "task_score_0_100": 31.527,
+        "task_scored_n": 3,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T3/M1": {
+        "benchmark_n": 65,
+        "submitted_n": 7,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 7,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T3/V1": {
+        "benchmark_n": 21,
+        "submitted_n": 2,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 2,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U1/A1": {
+        "benchmark_n": 0,
+        "submitted_n": 4,
+        "valid_parse_n": 2,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 50.0,
+        "task_scored_n": 4,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U1/M1": {
+        "benchmark_n": 0,
+        "submitted_n": 4,
+        "valid_parse_n": 2,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 50.0,
+        "task_scored_n": 4,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U1/V1": {
+        "benchmark_n": 0,
+        "submitted_n": 4,
+        "valid_parse_n": 1,
+        "valid_parse_rate": 0.25,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 4,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U2/M1": {
+        "benchmark_n": 0,
+        "submitted_n": 12,
+        "valid_parse_n": 5,
+        "valid_parse_rate": 0.4167,
+        "task_score_0_100": 33.3333,
+        "task_scored_n": 12,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U3/A1": {
+        "benchmark_n": 1,
+        "submitted_n": 0,
+        "valid_parse_n": 0,
+        "valid_parse_rate": null,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U3/M1": {
+        "benchmark_n": 52,
+        "submitted_n": 12,
+        "valid_parse_n": 8,
+        "valid_parse_rate": 0.6667,
+        "task_score_0_100": 25.0,
+        "task_scored_n": 12,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U3/V1": {
+        "benchmark_n": 2,
+        "submitted_n": 0,
+        "valid_parse_n": 0,
+        "valid_parse_rate": null,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      }
+    },
+    "scoring_note": "G Task Score is unavailable unless a G Judge is explicitly requested; G rows still report Stage-1 legality and offline four-view rendering. Full-1265 score treats unsubmitted and unscored G entries as zero."
+  },
+  "rows": [
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00008_3b650c8bd70b",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "C16",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00009_125b1ab57460",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "D",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00013_12e54583f556",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "C10",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00018_015aa064c13a",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "C17",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00025_324ac2b45d2b",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00035_19e13269788c",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "C13",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00036_1ae03476f165",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__visibility_conjunction_powerset_00041_1967ac26dca6",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "P2A_U3__frustum_shadow_powerset_2_1646786938",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "F",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "P2A_U3__frustum_shadow_powerset_5_376908338",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "C17",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "P2A_U3__visibility_conjunction_powerset_4_1957480232",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U3_08",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "B",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "G1_02",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "A1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "A1",
+        "primitive_count": 167,
+        "bounds_min": [
+          -0.032,
+          -0.302,
+          -0.432
+        ],
+        "bounds_max": [
+          0.032,
+          0.296,
+          0.4284852813742386
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_02/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_08",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G1_N09",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 530,
+        "bounds_min": [
+          -0.9,
+          -0.9,
+          -0.15
+        ],
+        "bounds_max": [
+          0.9,
+          0.9,
+          0.178
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N09/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_N16",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 472,
+        "bounds_min": [
+          -0.42,
+          -0.36,
+          -0.63791
+        ],
+        "bounds_max": [
+          0.42,
+          0.9698,
+          0.575
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N16/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_N23",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 1066,
+        "bounds_min": [
+          -0.5833333333333334,
+          -1.0,
+          -0.6666666666666666
+        ],
+        "bounds_max": [
+          0.5833333333333331,
+          0.49999999999999994,
+          0.9166666666666666
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N23/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_N24",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 502,
+        "bounds_min": [
+          -0.59811,
+          -0.4,
+          -0.63
+        ],
+        "bounds_max": [
+          0.60971,
+          0.70916,
+          0.52
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N24/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_N28",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 1012,
+        "bounds_min": [
+          -0.8333333333333334,
+          -1.0,
+          -0.8333333333333334
+        ],
+        "bounds_max": [
+          0.8333333333333331,
+          -0.08333333333333334,
+          0.9999999999999999
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N28/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_N31",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 496,
+        "bounds_min": [
+          -1.0,
+          -0.4166666666666667,
+          -0.75
+        ],
+        "bounds_max": [
+          0.9999999999999999,
+          0.5833333333333331,
+          0.5833333333333331
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N31/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_N36",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: decoded geometry extends outside supported world bounds"
+    },
+    {
+      "item_id": "G1_N54",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G1_N62",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 520,
+        "bounds_min": [
+          -0.488,
+          -0.9,
+          -0.48
+        ],
+        "bounds_max": [
+          0.685,
+          0.9010033660717139,
+          0.587625326446994
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N62/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_N63",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 376,
+        "bounds_min": [
+          -0.4166666666666667,
+          -1.0,
+          -0.6666666666666666
+        ],
+        "bounds_max": [
+          0.4166666666666667,
+          0.9999999999999999,
+          0.9166666666666666
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N63/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N07",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 204,
+        "bounds_min": [
+          -0.87,
+          -0.87,
+          -0.87
+        ],
+        "bounds_max": [
+          0.87,
+          0.87,
+          0.87
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N07/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N13",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "V1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G2_N19",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "A1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "A1",
+        "primitive_count": 496,
+        "bounds_min": [
+          -0.937923579706234,
+          -0.3379859168874074,
+          -0.9379463852595775
+        ],
+        "bounds_max": [
+          0.937923579706234,
+          0.3379859168874074,
+          0.9379463852595775
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N19/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N21",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 520,
+        "bounds_min": [
+          -0.62,
+          -0.965,
+          -0.62
+        ],
+        "bounds_max": [
+          0.62,
+          0.9,
+          0.62
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N21/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N26",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 456,
+        "bounds_min": [
+          -1.0,
+          -0.3333333333333334,
+          -0.75
+        ],
+        "bounds_max": [
+          0.7499999999999999,
+          0.3333333333333332,
+          0.9999999999999999
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N26/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N36",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "A1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "A1",
+        "primitive_count": 132,
+        "bounds_min": [
+          -0.5914521117287131,
+          -0.5914521117287131,
+          -0.5455651149410843
+        ],
+        "bounds_max": [
+          0.5914521117287131,
+          0.7957645019878172,
+          0.6857645019878171
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N36/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N38",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 548,
+        "bounds_min": [
+          -0.547352,
+          -0.6,
+          -0.547352
+        ],
+        "bounds_max": [
+          0.55,
+          0.85,
+          0.55
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N38/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N55",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: decoded geometry extends outside supported world bounds"
+    },
+    {
+      "item_id": "G2_N56",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: decoded geometry extends outside supported world bounds"
+    },
+    {
+      "item_id": "G2_N57",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "V1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G2_N60",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 464,
+        "bounds_min": [
+          -0.795,
+          -0.9,
+          -0.795
+        ],
+        "bounds_max": [
+          0.795,
+          0.58,
+          0.795
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N60/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N65",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 995,
+        "bounds_min": [
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "bounds_max": [
+          0.9999999999999999,
+          0.16666666666666666,
+          0.9999999999999999
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N65/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_07",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "A1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "A1",
+        "primitive_count": 434,
+        "bounds_min": [
+          -0.9941638830402613,
+          -0.5941638830402611,
+          -0.8942704853800326
+        ],
+        "bounds_max": [
+          0.9941638830402613,
+          0.8285409707600654,
+          0.8942704853800326
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_07/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N08",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 548,
+        "bounds_min": [
+          -0.935,
+          -0.8,
+          -0.455308
+        ],
+        "bounds_max": [
+          0.982641,
+          0.587246,
+          0.44
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N08/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N20",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 1064,
+        "bounds_min": [
+          -0.8333333333333334,
+          -1.0,
+          -1.0
+        ],
+        "bounds_max": [
+          0.8333333333333331,
+          0.6666666666666666,
+          0.9999999999999999
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N20/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N22",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 492,
+        "bounds_min": [
+          -0.71,
+          -0.86735,
+          -0.45
+        ],
+        "bounds_max": [
+          0.71,
+          0.9,
+          0.45
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N22/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N26",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: decoded geometry extends outside supported world bounds"
+    },
+    {
+      "item_id": "G3_N29",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "A1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "A1",
+        "primitive_count": 137,
+        "bounds_min": [
+          -0.31882439002805807,
+          -0.03072605586435659,
+          -0.13900069292606357
+        ],
+        "bounds_max": [
+          0.2678822509939086,
+          0.21018151396608914,
+          0.13900069292606357
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N29/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N30",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 239,
+        "bounds_min": [
+          -0.36765,
+          -0.9,
+          -0.882133
+        ],
+        "bounds_max": [
+          0.36765,
+          0.794933,
+          0.574233
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N30/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N38",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 1096,
+        "bounds_min": [
+          -0.8333333333333334,
+          -1.0,
+          -0.5
+        ],
+        "bounds_max": [
+          0.9166666666666666,
+          0.5833333333333331,
+          0.49999999999999994
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N38/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N47",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: decoded geometry extends outside supported world bounds"
+    },
+    {
+      "item_id": "G3_N48",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 1010,
+        "bounds_min": [
+          -0.9166666666666666,
+          -1.0,
+          -0.5
+        ],
+        "bounds_max": [
+          0.16666666666666666,
+          0.49999999999999994,
+          0.49999999999999994
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N48/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N54",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 856,
+        "bounds_min": [
+          -0.75,
+          -0.75,
+          -0.75
+        ],
+        "bounds_max": [
+          0.7499999999999999,
+          0.8333333333333331,
+          0.7499999999999999
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N54/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N58",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 488,
+        "bounds_min": [
+          -0.98,
+          -0.96,
+          -0.13
+        ],
+        "bounds_max": [
+          0.98,
+          0.75,
+          0.13
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N58/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "E1V13_deform_0002_7b66d9ac",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E1V13_deform_0005_2292ae7e",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "A1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.08555690562980955,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_deform_0031_2cf34ad8",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: malformed A1"
+    },
+    {
+      "item_id": "E1V13_deform_0052_61d81ffb",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.041888831010007954,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_deform_0078_9dc390fc",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 5.155321686440183,
+      "hard_pass": false,
+      "metrics": {
+        "score": 5.155321686440183,
+        "edit_progress": 0.14665576947228953,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 0.1830393850645331,
+        "baseline_to_target_loss": 0.10321536524069308,
+        "prediction_to_target_loss": 0.08807823642995583,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 0.29331153894457906,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_deform_0089_c4b57e96",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.002929926619123391,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_remove_0157_dd5e020f",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "A1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.0016694490818028873,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_remove_0171_dc627c89",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "A1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.0016694490818028873,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_remove_0172_2189e142",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "A1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.0016694490818028873,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_remove_0177_84e85a99",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.026566416040100238,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1_01",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.15935465609963206,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1_05",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false,
+      "metrics": {
+        "score": 0.0,
+        "edit_progress": 0.0,
+        "non_edit_preservation_rate": 0.8981723237597912,
+        "active_surface_quality": 0.5411764705882353,
+        "baseline_to_target_loss": 0.056650246305418706,
+        "prediction_to_target_loss": 0.09605911330049266,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 0.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E3V13_0066_c0db1d4b",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0094_f8edb1e8",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0098_2ddcb25d",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0102_caa3bbc3",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0115_71e61dac",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0129_05a5c269",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0132_322ea2e9",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0143_b828e502",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.3328994467946632,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 1,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E3V13_0152_652277fb",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0157_f5aa826c",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.33203252032520325,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 1,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E3V13_0177_6b3c8902",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3_10",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00004_31a720998a00",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00008_6660e15ed6ec",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00025_0be5f161231f",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00037_2e7760f1b2f2",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00039_412d1536d6cf",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00067_0cea7411c116",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00047_20f970408b0f",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "main_body_preservation_rate": 1.0,
+        "residual_noise_units": 0,
+        "noise_removal_rate": 1.0,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00063_1224db2de51f",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "main_body_preservation_rate": 1.0,
+        "residual_noise_units": 0,
+        "noise_removal_rate": 1.0,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00083_04d8f6da00e6",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "main_body_preservation_rate": 1.0,
+        "residual_noise_units": 0,
+        "noise_removal_rate": 1.0,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00110_51833fd7bcb6",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "main_body_preservation_rate": 1.0,
+        "residual_noise_units": 0,
+        "noise_removal_rate": 1.0,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00119_38ad3569593f",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "main_body_preservation_rate": 1.0,
+        "residual_noise_units": 0,
+        "noise_removal_rate": 1.0,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00122_161ab7484da1",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "main_body_preservation_rate": 1.0,
+        "residual_noise_units": 0,
+        "noise_removal_rate": 1.0,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_T1__surface_to_compact_representation_00050_57eaff6e8874",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 88.09815894296244,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 16.847079065739603,
+        "bidirectional_geometry_chamfer": 0.0,
+        "bidirectional_rgb_chamfer": 0.09444145440302315,
+        "V1IoU": 1.0,
+        "geometry_similarity": 1.0,
+        "rgb_similarity": 0.6236242396680204,
+        "psnr_similarity": 0.3743795347942134,
+        "structural_similarity": 1.0,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 88.09815894296244
+      }
+    },
+    {
+      "item_id": "N3D_T1__surface_to_compact_representation_00092_8cd9eb63d75b",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 0.0,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": 1.0,
+        "geometry_similarity": 1.0,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 1.0,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 100.0
+      }
+    },
+    {
+      "item_id": "N3D_T1__surface_to_compact_representation_00138_4d1852f04ed1",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 97.31678249065742,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 36.62926464230847,
+        "bidirectional_geometry_chamfer": 0.0,
+        "bidirectional_rgb_chamfer": 0.011286616753750178,
+        "V1IoU": 1.0,
+        "geometry_similarity": 1.0,
+        "rgb_similarity": 0.945129726898517,
+        "psnr_similarity": 0.813983658717966,
+        "structural_similarity": 1.0,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 97.31678249065742
+      }
+    },
+    {
+      "item_id": "N3D_T1__surface_to_compact_representation_00142_1c3111c39bd3",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 0.0,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": 1.0,
+        "geometry_similarity": 1.0,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 1.0,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 100.0
+      }
+    },
+    {
+      "item_id": "N3D_T1__surface_to_compact_representation_00190_59ba928671da",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 99.97238816169579,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 61.45573856249249,
+        "bidirectional_geometry_chamfer": 0.0,
+        "bidirectional_rgb_chamfer": 0.0003684971109613708,
+        "V1IoU": 1.0,
+        "geometry_similarity": 1.0,
+        "rgb_similarity": 0.9981592107797191,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 1.0,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 99.97238816169579
+      }
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00059_34767ee0a95c",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 40.98679509230685,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 0.2286855482933914,
+        "foreground_psnr_db": 8.179128635554681,
+        "bidirectional_geometry_chamfer": 0.07705302244043544,
+        "bidirectional_rgb_chamfer": 0.03458057220194808,
+        "V1IoU": null,
+        "geometry_similarity": 0.27686727460553195,
+        "rgb_similarity": 0.8412193260718074,
+        "psnr_similarity": 0.18175841412343735,
+        "structural_similarity": 0.27686727460553195,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 40.98679509230685
+      }
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00078_3c24121ea3ff",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: M1 header"
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00101_d08dba35ca12",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 37.01354455219784,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 0.17929490183825447,
+        "foreground_psnr_db": 10.986091119567988,
+        "bidirectional_geometry_chamfer": 0.08761739081540985,
+        "bidirectional_rgb_chamfer": 0.06080872965622618,
+        "V1IoU": null,
+        "geometry_similarity": 0.23216897151428997,
+        "rgb_similarity": 0.7378286607949227,
+        "psnr_similarity": 0.24413535821262194,
+        "structural_similarity": 0.23216897151428997,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 37.01354455219784
+      }
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00119_1dc397a4dec7",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 24.886587183960643,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 0.07990125228086287,
+        "foreground_psnr_db": 6.739802288047574,
+        "bidirectional_geometry_chamfer": 0.2779245147655496,
+        "bidirectional_rgb_chamfer": 0.0684772742520001,
+        "V1IoU": null,
+        "geometry_similarity": 0.009734536567258615,
+        "rgb_similarity": 0.7100737995928236,
+        "psnr_similarity": 0.14977338417883498,
+        "structural_similarity": 0.009734536567258615,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 24.886587183960643
+      }
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00132_2682064841d9",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 36.93623274553872,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 0.2645176496850205,
+        "foreground_psnr_db": 7.549867862881591,
+        "bidirectional_geometry_chamfer": 0.11047282321190272,
+        "bidirectional_rgb_chamfer": 0.048480778793807244,
+        "V1IoU": null,
+        "geometry_similarity": 0.15862478311999118,
+        "rgb_similarity": 0.7847391621209816,
+        "psnr_similarity": 0.1677748413973687,
+        "structural_similarity": 0.15862478311999118,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 36.93623274553872
+      }
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00203_002930720b1f",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 37.1789855730931,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 0.24205305651672435,
+        "foreground_psnr_db": 14.051315257171213,
+        "bidirectional_geometry_chamfer": 0.15176364364853767,
+        "bidirectional_rgb_chamfer": 0.013725391177435561,
+        "V1IoU": null,
+        "geometry_similarity": 0.07970730343505786,
+        "rgb_similarity": 0.933674917051383,
+        "psnr_similarity": 0.3122514501593603,
+        "structural_similarity": 0.07970730343505786,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 37.1789855730931
+      }
+    },
+    {
+      "item_id": "T1_07",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T2_01",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T2_02",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 99.91112760383825,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 183,
+        "moving_reference_units": 52,
+        "moving_predicted_units": 52,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 4.349171684112685e-05,
+        "moving_part_color_chamfer": 0.0002193031044189223,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 0.9993634791281069,
+          "precision": 1.0,
+          "recall": 0.9987277680583984,
+          "geometry": 4.349171684112685e-05,
+          "color": 0.0002193031044189223
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "rigid_fit_residual": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 99.91112760383825,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 4.55421123689787e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999240993599844,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999240993599844,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_04",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 99.95992178650414,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 50,
+        "moving_reference_units": 52,
+        "moving_predicted_units": 52,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 2.3777359022724354e-05,
+        "moving_part_color_chamfer": 6.199858299967733e-06,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 0.9999699647866205,
+          "precision": 1.0,
+          "recall": 0.9999399313774148,
+          "geometry": 2.3777359022724354e-05,
+          "color": 6.199858299967733e-06
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "rigid_fit_residual": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 99.95992178650414,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 2.214259392018113e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999630963577558,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999630963577558,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_05",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 25.0,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 0.8888888888888888,
+        "static_reference_units": 225,
+        "moving_reference_units": 28,
+        "moving_predicted_units": 53,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.025929510730413753,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": null,
+        "angular_error_status": "CARDINALITY_OR_NONRIGID_MISMATCH",
+        "static_base_chamfer": 0.011111111111111103,
+        "pose_valid": false,
+        "pose_status": "UNIDENTIFIABLE_CORRESPONDENCE",
+        "score": 25.0,
+        "pose_hard_pass": false,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 0.9564745196324145,
+        "foreground_psnr_db": 50.090035050362864,
+        "bidirectional_geometry_chamfer": 0.004981641656360975,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": 0.8201438848920863,
+        "geometry_similarity": 0.9203259658926992,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.8201438848920863,
+        "exact_static_recall": 0.8888888888888888
+      }
+    },
+    {
+      "item_id": "T2_07",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 99.56924826297698,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 0.998046875,
+        "static_reference_units": 176,
+        "moving_reference_units": 28,
+        "moving_predicted_units": 30,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 2.4410072200698076e-05,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 16,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 4.289374844895777e-18,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 2.4410072200698076e-05,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 99.56924826297698,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 3.1148533923711664e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999480871243138,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999480871243138,
+        "exact_static_recall": 0.998046875
+      }
+    },
+    {
+      "item_id": "T2_10",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "A1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 177,
+        "moving_reference_units": 123,
+        "moving_predicted_units": 123,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 41,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 0.0,
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 0.0,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 1.0,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 1.0,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_N3D_T2__audited_hinge_se3_00004_mechanical_bdced1a9ccc125749a",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 159,
+        "moving_reference_units": 230,
+        "moving_predicted_units": 230,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 58,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 0.0,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 2.0236003458987793e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999662738963062,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999662738963062,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_N3D_T2__audited_hinge_se3_00007_continuation_508b87b6831ce13b48",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 58,
+        "moving_reference_units": 186,
+        "moving_predicted_units": 186,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 34,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 0.0,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 2.2641792167189402e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999622643917273,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999622643917273,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_N3D_T2__audited_hinge_se3_00008_mechanical_3a383e3949e0929e5b",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 108,
+        "moving_reference_units": 206,
+        "moving_predicted_units": 206,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 38,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 0.0,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 3.4846539371181166e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999419241208505,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999419241208505,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_P2A_T2__audited_hinge_se3_1_45106336",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 370,
+        "moving_reference_units": 128,
+        "moving_predicted_units": 128,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 61,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 0.0,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 3.2260840665077725e-06,
+        "bidirectional_rgb_chamfer": 1.5556139714759423e-05,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999462333777015,
+        "rgb_similarity": 0.9999222223262663,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999462333777015,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_P2A_T2__audited_hinge_se3_2_697227285",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 58,
+        "moving_reference_units": 170,
+        "moving_predicted_units": 170,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 24,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 0.0,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "rigid_fit_residual": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 1.644092736850736e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999725988298047,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999725988298047,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_P2A_T2__audited_hinge_se3_3_562844037",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 58,
+        "moving_reference_units": 186,
+        "moving_predicted_units": 186,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 34,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 0.0,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 2.2472729591575705e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999625461520936,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999625461520936,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T3V13_rigid_0004_c6a5ec7c",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_rigid_0012_c9b56a56",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_rigid_0039_7b8ef5b5",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_rigid_0047_411907bc",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_rigid_0055_a8a71f9f",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_support_0009_519b67ee",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: M1 header"
+    },
+    {
+      "item_id": "T3V13_support_0037_3d0f6f49",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_support_0043_22ea959a",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_support_0050_43cf6045",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_support_0051_24b5c20a",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3_02",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "A1",
+      "parse_valid": true,
+      "score": 94.58101837465185,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "score": 94.58101837465185,
+        "edit_progress": 0.9681344916771671,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 0.9785535378835316,
+        "baseline_to_target_loss": 0.45333333333333337,
+        "prediction_to_target_loss": 0.014445697106350908,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 1,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity",
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 164,
+        "moving_reference_units": 136,
+        "moving_predicted_units": 136,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0017594745109517488,
+        "moving_part_color_chamfer": 0.0028871023616180718,
+        "angular_error_deg": null,
+        "angular_error_status": "MULTIPART_SURFACE_TARGET_CHECK_NO_FABRICATED_GLOBAL_ANGLE",
+        "reliable_pairs": 3,
+        "static_base_chamfer": 0.0,
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 51.71498353282495,
+        "bidirectional_geometry_chamfer": 0.005801347533828662,
+        "bidirectional_rgb_chamfer": 0.03161662911605816,
+        "V1IoU": null,
+        "geometry_similarity": 0.907838185953963,
+        "rgb_similarity": 0.8537787910842088,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.907838185953963,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T3_09",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "U1V18_M1_001",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "M1",
+      "prediction": "C03",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U1V18_V1_001",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "V1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_A1_002",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "A1",
+      "prediction": "C04",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U1V18_A1_008",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "A1",
+      "prediction": "C09",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U1V18_A1_010",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "A1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_M1_014",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "M1",
+      "prediction": "C08",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U1V18_M1_018",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_V1_018",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "V1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_V1_019",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "V1",
+      "prediction": "C03",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_A1_025",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "A1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_M1_031",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_V1_031",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "V1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_005",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "C01",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U2V18_M1_011",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "C04",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U2V18_M1_013",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_014",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_024",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_026",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "C07",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U2V18_M1_030",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "C12",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U2V18_M1_033",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_038",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "C16",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_041",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_044",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_049",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    }
+  ]
+}

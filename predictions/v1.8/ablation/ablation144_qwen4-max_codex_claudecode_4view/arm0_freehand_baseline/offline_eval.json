@@ -1,0 +1,2583 @@
+{
+  "summary": {
+    "benchmark_n": 1078,
+    "submitted_n": 144,
+    "coverage": 0.1336,
+    "unknown_prediction_ids": 0,
+    "predictions_missing_truth": 0,
+    "valid_parse_n": 60,
+    "valid_parse_rate": 0.4167,
+    "task_score_0_100": 23.0249,
+    "task_scored_n": 126,
+    "evaluated_subset_score_0_100": 23.0249,
+    "full_1265_score_0_100": null,
+    "unsubmitted_count": 934,
+    "g_stage1_valid_n": 18,
+    "g_judge_requested": false,
+    "g_rubrics_loaded": 216,
+    "api_calls": 0,
+    "g_judge_cache_hits": 0,
+    "g_judge_errors": 0,
+    "g_judge_prompt_tokens": 0,
+    "g_judge_completion_tokens": 0,
+    "subset_only": true,
+    "groups": {
+      "E/E1/A1": {
+        "benchmark_n": 42,
+        "submitted_n": 5,
+        "valid_parse_n": 4,
+        "valid_parse_rate": 0.8,
+        "task_score_0_100": 79.4367,
+        "task_scored_n": 5,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E1/M1": {
+        "benchmark_n": 51,
+        "submitted_n": 5,
+        "valid_parse_n": 1,
+        "valid_parse_rate": 0.2,
+        "task_score_0_100": 11.1499,
+        "task_scored_n": 5,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E1/V1": {
+        "benchmark_n": 20,
+        "submitted_n": 2,
+        "valid_parse_n": 2,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 2,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E3/A1": {
+        "benchmark_n": 4,
+        "submitted_n": 1,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 1,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E3/M1": {
+        "benchmark_n": 76,
+        "submitted_n": 11,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 11,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E3/V1": {
+        "benchmark_n": 3,
+        "submitted_n": 0,
+        "valid_parse_n": 0,
+        "valid_parse_rate": null,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E4/A1": {
+        "benchmark_n": 3,
+        "submitted_n": 0,
+        "valid_parse_n": 0,
+        "valid_parse_rate": null,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E4/M1": {
+        "benchmark_n": 4,
+        "submitted_n": 0,
+        "valid_parse_n": 0,
+        "valid_parse_rate": null,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "E/E4/V1": {
+        "benchmark_n": 148,
+        "submitted_n": 12,
+        "valid_parse_n": 6,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 49.806,
+        "task_scored_n": 12,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "G/G1/A1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 4,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 0
+      },
+      "G/G1/M1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 1,
+        "valid_parse_rate": 0.25,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 3,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 1
+      },
+      "G/G1/V1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 4,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 4
+      },
+      "G/G2/A1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 1,
+        "valid_parse_rate": 0.25,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 3,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 1
+      },
+      "G/G2/M1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 1,
+        "valid_parse_rate": 0.25,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 3,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 1
+      },
+      "G/G2/V1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 3,
+        "valid_parse_rate": 0.75,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 1,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 3
+      },
+      "G/G3/A1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 2,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 2,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 2
+      },
+      "G/G3/M1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 2,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 2,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 2
+      },
+      "G/G3/V1": {
+        "benchmark_n": 24,
+        "submitted_n": 4,
+        "valid_parse_n": 4,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": 4
+      },
+      "T/T1/A1": {
+        "benchmark_n": 13,
+        "submitted_n": 1,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 1,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T1/M1": {
+        "benchmark_n": 76,
+        "submitted_n": 6,
+        "valid_parse_n": 1,
+        "valid_parse_rate": 0.1667,
+        "task_score_0_100": 6.1972,
+        "task_scored_n": 6,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T1/V1": {
+        "benchmark_n": 67,
+        "submitted_n": 5,
+        "valid_parse_n": 5,
+        "valid_parse_rate": 1.0,
+        "task_score_0_100": 77.6709,
+        "task_scored_n": 5,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T2/A1": {
+        "benchmark_n": 4,
+        "submitted_n": 2,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 2,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T2/M1": {
+        "benchmark_n": 18,
+        "submitted_n": 9,
+        "valid_parse_n": 7,
+        "valid_parse_rate": 0.7778,
+        "task_score_0_100": 69.4438,
+        "task_scored_n": 9,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T2/V1": {
+        "benchmark_n": 2,
+        "submitted_n": 1,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 1,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T3/A1": {
+        "benchmark_n": 22,
+        "submitted_n": 3,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 3,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T3/M1": {
+        "benchmark_n": 65,
+        "submitted_n": 7,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 7,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "T/T3/V1": {
+        "benchmark_n": 21,
+        "submitted_n": 2,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 2,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U1/A1": {
+        "benchmark_n": 0,
+        "submitted_n": 4,
+        "valid_parse_n": 2,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 50.0,
+        "task_scored_n": 4,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U1/M1": {
+        "benchmark_n": 0,
+        "submitted_n": 4,
+        "valid_parse_n": 2,
+        "valid_parse_rate": 0.5,
+        "task_score_0_100": 50.0,
+        "task_scored_n": 4,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U1/V1": {
+        "benchmark_n": 0,
+        "submitted_n": 4,
+        "valid_parse_n": 3,
+        "valid_parse_rate": 0.75,
+        "task_score_0_100": 25.0,
+        "task_scored_n": 4,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U2/M1": {
+        "benchmark_n": 0,
+        "submitted_n": 12,
+        "valid_parse_n": 0,
+        "valid_parse_rate": 0.0,
+        "task_score_0_100": 0.0,
+        "task_scored_n": 12,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U3/A1": {
+        "benchmark_n": 1,
+        "submitted_n": 0,
+        "valid_parse_n": 0,
+        "valid_parse_rate": null,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U3/M1": {
+        "benchmark_n": 52,
+        "submitted_n": 12,
+        "valid_parse_n": 9,
+        "valid_parse_rate": 0.75,
+        "task_score_0_100": 25.0,
+        "task_scored_n": 12,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      },
+      "U/U3/V1": {
+        "benchmark_n": 2,
+        "submitted_n": 0,
+        "valid_parse_n": 0,
+        "valid_parse_rate": null,
+        "task_score_0_100": null,
+        "task_scored_n": 0,
+        "full_scale_score_0_100": null,
+        "g_stage1_valid_n": null
+      }
+    },
+    "scoring_note": "G Task Score is unavailable unless a G Judge is explicitly requested; G rows still report Stage-1 legality and offline four-view rendering. Full-1265 score treats unsubmitted and unscored G entries as zero."
+  },
+  "rows": [
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00008_3b650c8bd70b",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "C16",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00009_125b1ab57460",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "D",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00013_12e54583f556",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "C10",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00018_015aa064c13a",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "C17",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00025_324ac2b45d2b",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "C16",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00035_19e13269788c",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "C13",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__frustum_shadow_powerset_00036_1ae03476f165",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "N3D_U3__visibility_conjunction_powerset_00041_1967ac26dca6",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "P2A_U3__frustum_shadow_powerset_2_1646786938",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "F",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "P2A_U3__frustum_shadow_powerset_5_376908338",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "C17",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "P2A_U3__visibility_conjunction_powerset_4_1957480232",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U3_08",
+      "pillar": "U",
+      "subclass": "U3",
+      "mode": "M1",
+      "prediction": "B",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "G1_02",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G1_08",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G1_N09",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "M1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G1_N16",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "M1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G1_N23",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 1034,
+        "bounds_min": [
+          -0.6666666666666666,
+          -1.0,
+          -0.6666666666666666
+        ],
+        "bounds_max": [
+          0.6666666666666666,
+          0.49999999999999994,
+          0.9166666666666666
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N23/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_N24",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 384,
+        "bounds_min": [
+          -0.71,
+          -0.31,
+          -0.71
+        ],
+        "bounds_max": [
+          0.71,
+          0.9721,
+          0.6
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N24/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_N28",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 862,
+        "bounds_min": [
+          -0.5833333333333334,
+          -0.5833333333333334,
+          -0.9166666666666666
+        ],
+        "bounds_max": [
+          0.5833333333333331,
+          0.3333333333333332,
+          0.9999999999999999
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N28/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_N31",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 797,
+        "bounds_min": [
+          -0.9166666666666666,
+          -0.5833333333333334,
+          -0.8333333333333334
+        ],
+        "bounds_max": [
+          0.9166666666666666,
+          0.5833333333333331,
+          0.8333333333333331
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N31/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G1_N36",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: decoded geometry extends outside supported world bounds"
+    },
+    {
+      "item_id": "G1_N54",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G1_N62",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "M1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G1_N63",
+      "pillar": "G",
+      "subclass": "G1",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 414,
+        "bounds_min": [
+          -0.4166666666666667,
+          -1.0,
+          -0.6666666666666666
+        ],
+        "bounds_max": [
+          0.3333333333333332,
+          0.9166666666666666,
+          0.9999999999999999
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G1_N63/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N07",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "M1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G2_N13",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 1096,
+        "bounds_min": [
+          -0.8333333333333334,
+          -0.8333333333333334,
+          -0.8333333333333334
+        ],
+        "bounds_max": [
+          0.8333333333333331,
+          0.8333333333333331,
+          0.8333333333333331
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N13/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N19",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G2_N21",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "M1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G2_N26",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 448,
+        "bounds_min": [
+          -0.9166666666666666,
+          -0.4166666666666667,
+          -0.5833333333333334
+        ],
+        "bounds_max": [
+          0.5833333333333331,
+          0.4166666666666667,
+          0.9166666666666666
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N26/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N36",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "A1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "A1",
+        "primitive_count": 163,
+        "bounds_min": [
+          -0.8657645019878171,
+          -0.8341638830402611,
+          -0.8341638830402611
+        ],
+        "bounds_max": [
+          0.8657645019878171,
+          0.8741638830402612,
+          1.0141638830402613
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N36/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N38",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 416,
+        "bounds_min": [
+          -0.62,
+          -0.72,
+          -0.62
+        ],
+        "bounds_max": [
+          0.62,
+          0.95,
+          0.62
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N38/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G2_N55",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: decoded geometry extends outside supported world bounds"
+    },
+    {
+      "item_id": "G2_N56",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: decoded geometry extends outside supported world bounds"
+    },
+    {
+      "item_id": "G2_N57",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "V1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G2_N60",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "M1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G2_N65",
+      "pillar": "G",
+      "subclass": "G2",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 1065,
+        "bounds_min": [
+          -0.8333333333333334,
+          -1.0,
+          -0.8333333333333334
+        ],
+        "bounds_max": [
+          0.4166666666666667,
+          0.4166666666666667,
+          0.9166666666666666
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G2_N65/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_07",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "A1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "A1",
+        "primitive_count": 450,
+        "bounds_min": [
+          -0.8280000000000001,
+          -0.3585409707600653,
+          -0.528
+        ],
+        "bounds_max": [
+          0.928,
+          0.7485409707600653,
+          0.528
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_07/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N08",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 536,
+        "bounds_min": [
+          -0.95,
+          -0.8,
+          -0.545
+        ],
+        "bounds_max": [
+          0.99,
+          0.94,
+          0.545
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N08/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N20",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 980,
+        "bounds_min": [
+          -0.9166666666666666,
+          -1.0,
+          -0.5833333333333334
+        ],
+        "bounds_max": [
+          0.9166666666666666,
+          0.5833333333333331,
+          0.5833333333333331
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N20/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N22",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "M1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "G3_N26",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "A1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "A1",
+        "primitive_count": 143,
+        "bounds_min": [
+          -0.8974182473781354,
+          -0.018000000000000002,
+          -0.32290422345742636
+        ],
+        "bounds_max": [
+          0.7975271286534683,
+          1.3501815139660893,
+          0.32290422345742636
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N26/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N29",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: decoded geometry extends outside supported world bounds"
+    },
+    {
+      "item_id": "G3_N30",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "M1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "M1",
+        "primitive_count": 203,
+        "bounds_min": [
+          -0.335,
+          -0.85,
+          -0.835
+        ],
+        "bounds_max": [
+          0.335,
+          0.675,
+          0.568
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N30/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N38",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 1050,
+        "bounds_min": [
+          -0.9166666666666666,
+          -1.0,
+          -0.5
+        ],
+        "bounds_max": [
+          0.8333333333333331,
+          0.49999999999999994,
+          0.4166666666666667
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N38/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N47",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "A1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: decoded geometry extends outside supported world bounds"
+    },
+    {
+      "item_id": "G3_N48",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 987,
+        "bounds_min": [
+          -0.9166666666666666,
+          -1.0,
+          -0.5
+        ],
+        "bounds_max": [
+          0.16666666666666666,
+          0.4166666666666667,
+          0.49999999999999994
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N48/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N54",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "V1",
+      "parse_valid": true,
+      "stage1_valid": true,
+      "stage1": {
+        "mode": "V1",
+        "primitive_count": 848,
+        "bounds_min": [
+          -1.0,
+          -0.5,
+          -1.0
+        ],
+        "bounds_max": [
+          0.9999999999999999,
+          0.3333333333333332,
+          0.9999999999999999
+        ]
+      },
+      "rendered_four_view": "/data3/whn/Project-demonbrain/DemonBrain/outputs/v18_batch_runs/g_judge_render/stage1/G3_N54/g_four_view.png",
+      "score": null,
+      "api_calls": 0,
+      "note": "Stage-1 only; no visual Judge was requested."
+    },
+    {
+      "item_id": "G3_N58",
+      "pillar": "G",
+      "subclass": "G3",
+      "mode": "M1",
+      "parse_valid": false,
+      "stage1_valid": false,
+      "score": 0.0,
+      "parse_error": "ValueError: no JSON object in generated output"
+    },
+    {
+      "item_id": "E1V13_deform_0002_7b66d9ac",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false,
+      "metrics": {
+        "score": 0.0,
+        "edit_progress": 0.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 0.0,
+        "baseline_to_target_loss": 0.0017636684303350414,
+        "prediction_to_target_loss": 0.0035211267605633756,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 0.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_deform_0005_2292ae7e",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "A1",
+      "parse_valid": true,
+      "score": 97.1832775778998,
+      "hard_pass": true,
+      "metrics": {
+        "score": 97.1832775778998,
+        "edit_progress": 0.9480527677838789,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 0.9777777777777777,
+        "baseline_to_target_loss": 0.08555690562980955,
+        "prediction_to_target_loss": 0.004444444444444473,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_deform_0031_2cf34ad8",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E1V13_deform_0052_61d81ffb",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E1V13_deform_0078_9dc390fc",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: M1 header"
+    },
+    {
+      "item_id": "E1V13_deform_0089_c4b57e96",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E1V13_remove_0157_dd5e020f",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "A1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.0016694490818028873,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_remove_0171_dc627c89",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "A1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.0016694490818028873,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_remove_0172_2189e142",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "A1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "edit_progress": 1.0,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 1.0,
+        "baseline_to_target_loss": 0.0016694490818028873,
+        "prediction_to_target_loss": 0.0,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1V13_remove_0177_84e85a99",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E1_01",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 55.749493472958946,
+      "hard_pass": false,
+      "metrics": {
+        "score": 55.749493472958946,
+        "edit_progress": 0.521849673647947,
+        "non_edit_preservation_rate": 1.0,
+        "active_surface_quality": 0.56640625,
+        "baseline_to_target_loss": 0.15935465609963206,
+        "prediction_to_target_loss": 0.07619548081975824,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 1.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E1_05",
+      "pillar": "E",
+      "subclass": "E1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false,
+      "metrics": {
+        "score": 0.0,
+        "edit_progress": 0.0,
+        "non_edit_preservation_rate": 0.9399477806788512,
+        "active_surface_quality": 0.6666666666666666,
+        "baseline_to_target_loss": 0.056650246305418706,
+        "prediction_to_target_loss": 0.056650246305418706,
+        "identity_copy_detected": false,
+        "positive_progress_gate_factor": 0.0,
+        "static_preservation_power": 2,
+        "region_metric": "bidirectional world surface + RGB coverage; no index/row identity"
+      }
+    },
+    {
+      "item_id": "E3V13_0066_c0db1d4b",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0094_f8edb1e8",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0098_2ddcb25d",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0102_caa3bbc3",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0115_71e61dac",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0129_05a5c269",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0132_322ea2e9",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0143_b828e502",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: M1 header"
+    },
+    {
+      "item_id": "E3V13_0152_652277fb",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0157_f5aa826c",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3V13_0177_6b3c8902",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "E3_10",
+      "pillar": "E",
+      "subclass": "E3",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00004_31a720998a00",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00008_6660e15ed6ec",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 97.6725398517257,
+      "hard_pass": true,
+      "metrics": {
+        "score": 97.6725398517257,
+        "precision": 0.9981751824817519,
+        "recall": 0.9981751824817519,
+        "f1": 0.9981751824817519,
+        "main_body_preservation_rate": 0.9981751824817519,
+        "residual_noise_units": 1,
+        "noise_removal_rate": 0.98989898989899,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00025_0be5f161231f",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00037_2e7760f1b2f2",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00039_412d1536d6cf",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__contact_bridge_topology_denoise_00067_0cea7411c116",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "main_body_preservation_rate": 1.0,
+        "residual_noise_units": 0,
+        "noise_removal_rate": 1.0,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00047_20f970408b0f",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00063_1224db2de51f",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "main_body_preservation_rate": 1.0,
+        "residual_noise_units": 0,
+        "noise_removal_rate": 1.0,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00083_04d8f6da00e6",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "main_body_preservation_rate": 1.0,
+        "residual_noise_units": 0,
+        "noise_removal_rate": 1.0,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00110_51833fd7bcb6",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "main_body_preservation_rate": 1.0,
+        "residual_noise_units": 0,
+        "noise_removal_rate": 1.0,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00119_38ad3569593f",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "score": 100.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "main_body_preservation_rate": 1.0,
+        "residual_noise_units": 0,
+        "noise_removal_rate": 1.0,
+        "identity_copy_detected": false
+      }
+    },
+    {
+      "item_id": "N3D_E4__floating_artifact_denoise_00122_161ab7484da1",
+      "pillar": "E",
+      "subclass": "E4",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_T1__surface_to_compact_representation_00050_57eaff6e8874",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 71.87617354678298,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 0.8655318420192678,
+        "foreground_psnr_db": 16.486022125173307,
+        "bidirectional_geometry_chamfer": 0.03239933169810606,
+        "bidirectional_rgb_chamfer": 0.047050530794533904,
+        "V1IoU": 0.5822222222222222,
+        "geometry_similarity": 0.5827547432728177,
+        "rgb_similarity": 0.7903711339934368,
+        "psnr_similarity": 0.36635604722607346,
+        "structural_similarity": 0.5822222222222222,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 71.87617354678298
+      }
+    },
+    {
+      "item_id": "N3D_T1__surface_to_compact_representation_00092_8cd9eb63d75b",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 95.63741140154656,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 0.9861111111111112,
+        "foreground_psnr_db": 75.45208008682665,
+        "bidirectional_geometry_chamfer": 0.005494505494505495,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": 0.8241758241758241,
+        "geometry_similarity": 0.9124927930581994,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.8241758241758241,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 95.63741140154656
+      }
+    },
+    {
+      "item_id": "N3D_T1__surface_to_compact_representation_00138_4d1852f04ed1",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 70.43613775348138,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 0.8686808510638299,
+        "foreground_psnr_db": 15.564093739447749,
+        "bidirectional_geometry_chamfer": 0.027193146565715864,
+        "bidirectional_rgb_chamfer": 0.08616118799099935,
+        "V1IoU": 0.5277777777777778,
+        "geometry_similarity": 0.6355788570483691,
+        "rgb_similarity": 0.649985034661628,
+        "psnr_similarity": 0.3458687497655055,
+        "structural_similarity": 0.5277777777777778,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 70.43613775348138
+      }
+    },
+    {
+      "item_id": "N3D_T1__surface_to_compact_representation_00142_1c3111c39bd3",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 79.55285505156216,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 0.9025025295050725,
+        "foreground_psnr_db": 24.055664644675247,
+        "bidirectional_geometry_chamfer": 0.024217751773540845,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": 0.5434782608695652,
+        "geometry_similarity": 0.6678917321336819,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 0.5345703254372277,
+        "structural_similarity": 0.5434782608695652,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 79.55285505156216
+      }
+    },
+    {
+      "item_id": "N3D_T1__surface_to_compact_representation_00190_59ba928671da",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "V1",
+      "parse_valid": true,
+      "score": 70.85184992153893,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 0.6523774328652377,
+        "foreground_psnr_db": 30.94471085844641,
+        "bidirectional_geometry_chamfer": 0.01686305366500622,
+        "bidirectional_rgb_chamfer": 0.06637692196449814,
+        "V1IoU": 0.4765625,
+        "geometry_similarity": 0.754989909731265,
+        "rgb_similarity": 0.7175701186208053,
+        "psnr_similarity": 0.6876602412988091,
+        "structural_similarity": 0.4765625,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 70.85184992153893
+      }
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00059_34767ee0a95c",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00078_3c24121ea3ff",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00101_d08dba35ca12",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00119_1dc397a4dec7",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: M1 header"
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00132_2682064841d9",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "N3D_T1__topology_preserving_intertranslation_00203_002930720b1f",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 37.183390827061814,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "six_view_iou": 0.24205305651672435,
+        "foreground_psnr_db": 14.051315257171213,
+        "bidirectional_geometry_chamfer": 0.1516689734315948,
+        "bidirectional_rgb_chamfer": 0.013725391177435561,
+        "V1IoU": null,
+        "geometry_similarity": 0.07983316783416407,
+        "rgb_similarity": 0.933674917051383,
+        "psnr_similarity": 0.3122514501593603,
+        "structural_similarity": 0.07983316783416407,
+        "exact_static_recall": 1.0,
+        "identity_copy_detected": false,
+        "score": 37.183390827061814
+      }
+    },
+    {
+      "item_id": "T1_07",
+      "pillar": "T",
+      "subclass": "T1",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: A1 rows: integers required"
+    },
+    {
+      "item_id": "T2_01",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T2_02",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: M1 header"
+    },
+    {
+      "item_id": "T2_04",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 25.0,
+      "hard_pass": false,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 50,
+        "moving_reference_units": 52,
+        "moving_predicted_units": 52,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.037806752685438746,
+        "moving_part_color_chamfer": 0.030338995288986384,
+        "angular_error_deg": null,
+        "angular_error_status": "AMBIGUOUS_CORRESPONDENCE",
+        "reliable_pairs": 0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 0.6189310995311386,
+          "precision": 0.614444335561981,
+          "recall": 0.6234838715370926,
+          "geometry": 0.037806752685438746,
+          "color": 0.030338995288986384
+        },
+        "pose_valid": false,
+        "pose_status": "NO_WORLD_HINGE",
+        "score": 25.0,
+        "pose_hard_pass": false,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 0.9351851851851851,
+        "foreground_psnr_db": 27.381623158462645,
+        "bidirectional_geometry_chamfer": 0.0023452487742677626,
+        "bidirectional_rgb_chamfer": 0.005438125217823526,
+        "V1IoU": null,
+        "geometry_similarity": 0.9616665792866729,
+        "rgb_similarity": 0.9731757111615918,
+        "psnr_similarity": 0.6084805146325032,
+        "structural_similarity": 0.9616665792866729,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_05",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T2_07",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T2_10",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T2_N3D_T2__audited_hinge_se3_00004_mechanical_bdced1a9ccc125749a",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 99.99401667310482,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 159,
+        "moving_reference_units": 230,
+        "moving_predicted_units": 230,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 1.3053285426084075e-07,
+        "moving_part_color_chamfer": 7.689174710960962e-05,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 42,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 0.9998063738356081,
+          "precision": 1.0,
+          "recall": 0.9996128226388836,
+          "geometry": 1.3053285426084075e-07,
+          "color": 7.689174710960962e-05
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 99.99401667310482,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 2.06249625206567e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.999965625653277,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.999965625653277,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_N3D_T2__audited_hinge_se3_00007_continuation_508b87b6831ce13b48",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 58,
+        "moving_reference_units": 186,
+        "moving_predicted_units": 186,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 34,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 0.0,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 2.2641792167189402e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999622643917273,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999622643917273,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_N3D_T2__audited_hinge_se3_00008_mechanical_3a383e3949e0929e5b",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 108,
+        "moving_reference_units": 206,
+        "moving_predicted_units": 206,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 38,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 0.0,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 3.4846539371181166e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999419241208505,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999419241208505,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_P2A_T2__audited_hinge_se3_1_45106336",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 370,
+        "moving_reference_units": 128,
+        "moving_predicted_units": 128,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 61,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 0.0,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 3.225779609732602e-06,
+        "bidirectional_rgb_chamfer": 1.5556139714759423e-05,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999462384517083,
+        "rgb_similarity": 0.9999222223262663,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999462384517083,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_P2A_T2__audited_hinge_se3_2_697227285",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 58,
+        "moving_reference_units": 170,
+        "moving_predicted_units": 170,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 24,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 0.0,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "rigid_fit_residual": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 1.6504983807532822e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999724920720041,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999724920720041,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T2_P2A_T2__audited_hinge_se3_3_562844037",
+      "pillar": "T",
+      "subclass": "T2",
+      "mode": "M1",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true,
+      "metrics": {
+        "caught_exception": null,
+        "static_exact_preservation_rate": 1.0,
+        "static_reference_units": 58,
+        "moving_reference_units": 186,
+        "moving_predicted_units": 186,
+        "static_region_method": "spatial surface coverage + RGB; no index identities",
+        "moving_part_chamfer": 0.0,
+        "moving_part_color_chamfer": 0.0,
+        "angular_error_deg": 0.0,
+        "angular_error_status": "PREDICTION_DERIVED_KABSCH",
+        "reliable_pairs": 34,
+        "rigid_fit_residual": 0.0,
+        "static_base_chamfer": 0.0,
+        "active_point_coverage": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "geometry": 0.0,
+          "color": 0.0
+        },
+        "pose_valid": true,
+        "pose_status": "BIDIRECTIONAL_SPATIAL_SURFACE_EQUIVALENCE",
+        "hinge_translation_error": 0.0,
+        "centroid_translation_error": 0.0,
+        "score": 100.0,
+        "pose_hard_pass": true,
+        "identity_copy_detected": false,
+        "formula": "100 * static_surface_coverage^2 * (0.50 moving_surface + 0.30 full_SE3_pose + 0.15 moving_RGB + 0.05 silhouette); invalid/wrong pose cap25; copy0",
+        "six_view_iou": 1.0,
+        "foreground_psnr_db": 100.0,
+        "bidirectional_geometry_chamfer": 2.2472106800567364e-06,
+        "bidirectional_rgb_chamfer": 0.0,
+        "V1IoU": null,
+        "geometry_similarity": 0.9999625471900397,
+        "rgb_similarity": 1.0,
+        "psnr_similarity": 1.0,
+        "structural_similarity": 0.9999625471900397,
+        "exact_static_recall": 1.0
+      }
+    },
+    {
+      "item_id": "T3V13_rigid_0004_c6a5ec7c",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_rigid_0012_c9b56a56",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_rigid_0039_7b8ef5b5",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_rigid_0047_411907bc",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: malformed V1"
+    },
+    {
+      "item_id": "T3V13_rigid_0055_a8a71f9f",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_support_0009_519b67ee",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_support_0037_3d0f6f49",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_support_0043_22ea959a",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3V13_support_0050_43cf6045",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: M1 header"
+    },
+    {
+      "item_id": "T3V13_support_0051_24b5c20a",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "M1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3_02",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "A1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "T3_09",
+      "pillar": "T",
+      "subclass": "T3",
+      "mode": "V1",
+      "score": 0.0,
+      "parse_valid": false,
+      "hard_pass": false,
+      "parse_error": "ProtocolError: empty primitive"
+    },
+    {
+      "item_id": "U1V18_M1_001",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "M1",
+      "prediction": "C03",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U1V18_V1_001",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "V1",
+      "prediction": "C07",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U1V18_A1_002",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "A1",
+      "prediction": "C04",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U1V18_A1_008",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "A1",
+      "prediction": "C09",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U1V18_A1_010",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "A1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_M1_014",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "M1",
+      "prediction": "C08",
+      "parse_valid": true,
+      "score": 100.0,
+      "hard_pass": true
+    },
+    {
+      "item_id": "U1V18_M1_018",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_V1_018",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "V1",
+      "prediction": "C04",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_V1_019",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "V1",
+      "prediction": "C03",
+      "parse_valid": true,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_A1_025",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "A1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_M1_031",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U1V18_V1_031",
+      "pillar": "U",
+      "subclass": "U1",
+      "mode": "V1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_005",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_011",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_013",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_014",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_024",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_026",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_030",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_033",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_038",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_041",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_044",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    },
+    {
+      "item_id": "U2V18_M1_049",
+      "pillar": "U",
+      "subclass": "U2",
+      "mode": "M1",
+      "prediction": "",
+      "parse_valid": false,
+      "score": 0.0,
+      "hard_pass": false
+    }
+  ]
+}

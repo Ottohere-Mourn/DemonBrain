@@ -1,0 +1,22 @@
+{
+  "arm": "arm1_codex_cli",
+  "model_id": "qwen4-max",
+  "provider_model": "qwen4-max",
+  "timeout_seconds": 240,
+  "concurrency": 3,
+  "started_at": "2026-12-22T12:27:42.426495+00:00",
+  "completed_at": "2026-12-22T15:01:48.536791+00:00",
+  "items_total": 144,
+  "items_completed": 144,
+  "errors_this_run": 0,
+  "fallback_stdout_count": 66,
+  "timed_out_count": 71,
+  "total_llm_turns": 1097,
+  "total_tool_calls": 972,
+  "usage_totals": {
+    "prompt_tokens": 19825359,
+    "completion_tokens": 1207216,
+    "reasoning_tokens": 822978,
+    "total_tokens": 21032575
+  }
+}
