@@ -90,5 +90,28 @@
       "reasoning_tokens": 2822989,
       "total_tokens": 5619931
     }
+  },
+  "arm3_freehand_input4view_hd": {
+    "items_completed": 144,
+    "uet108_score_0_100": 31.48,
+    "uet108_n": 108,
+    "pillar_scores": {
+      "U": 25.0,
+      "E": 38.77,
+      "T": 30.69
+    },
+    "g36_stage1_valid_n": 18,
+    "overall_valid_parse_n": 92,
+    "overall_valid_parse_rate": 0.6389,
+    "avg_prompt_tokens": 12218.3,
+    "avg_completion_tokens": 26182.9,
+    "avg_reasoning_tokens": 18908.3,
+    "avg_total_tokens": 38401.2,
+    "usage_totals": {
+      "prompt_tokens": 1759432,
+      "completion_tokens": 3770340,
+      "reasoning_tokens": 2722795,
+      "total_tokens": 5529772
+    }
   }
 }

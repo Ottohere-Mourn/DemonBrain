@@ -1,0 +1,23 @@
+{
+  "arm": "arm3_freehand_input4view_hd",
+  "render_dir": "/data3/whn/Project-demonbrain/DemonBrain/benchmark/v1.8/ablation/rendered_inputs_108_hd",
+  "model_id": "qwen4-max",
+  "provider_model": "qwen4-max",
+  "started_at": "2026-12-24T15:37:15.041921+00:00",
+  "completed_at": "2026-12-24T16:24:54.155265+00:00",
+  "items_total": 144,
+  "items_completed": 144,
+  "uet_api_requests": 108,
+  "g_skipped_copied_from_arm0": 36,
+  "errors_this_run": 0,
+  "finish_reason_counts": {
+    "stop": 132,
+    "length": 12
+  },
+  "usage_totals": {
+    "prompt_tokens": 1759432,
+    "completion_tokens": 3770340,
+    "reasoning_tokens": 2722795,
+    "total_tokens": 5529772
+  }
+}
