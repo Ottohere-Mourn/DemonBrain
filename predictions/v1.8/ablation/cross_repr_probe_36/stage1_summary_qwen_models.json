@@ -1,0 +1,78 @@
+{
+  "qwen3.8-flash": {
+    "model_id": "qwen3.8-flash",
+    "total_items": 36,
+    "new_items": 24,
+    "native_items": 12,
+    "stage1_admitted_36": 20,
+    "stage1_admission_rate_36": 55.56,
+    "by_mode": {
+      "M1": {
+        "total": 12,
+        "admitted": 8,
+        "new_total": 8,
+        "new_admitted": 4,
+        "native_total": 4,
+        "native_admitted": 4,
+        "admission_pct": 66.67
+      },
+      "V1": {
+        "total": 12,
+        "admitted": 4,
+        "new_total": 8,
+        "new_admitted": 0,
+        "native_total": 4,
+        "native_admitted": 4,
+        "admission_pct": 33.33
+      },
+      "A1": {
+        "total": 12,
+        "admitted": 8,
+        "new_total": 8,
+        "new_admitted": 6,
+        "native_total": 4,
+        "native_admitted": 2,
+        "admission_pct": 66.67
+      }
+    },
+    "sol_judge_status": "PENDING_EXTERNAL_SOL_JUDGE (GPT-6.2 Sol API & v23_sol_full_scored.json not present on this host)"
+  },
+  "qwen4-max": {
+    "model_id": "qwen4-max",
+    "total_items": 36,
+    "new_items": 24,
+    "native_items": 12,
+    "stage1_admitted_36": 12,
+    "stage1_admission_rate_36": 33.33,
+    "by_mode": {
+      "M1": {
+        "total": 12,
+        "admitted": 6,
+        "new_total": 8,
+        "new_admitted": 5,
+        "native_total": 4,
+        "native_admitted": 1,
+        "admission_pct": 50.0
+      },
+      "V1": {
+        "total": 12,
+        "admitted": 4,
+        "new_total": 8,
+        "new_admitted": 0,
+        "native_total": 4,
+        "native_admitted": 4,
+        "admission_pct": 33.33
+      },
+      "A1": {
+        "total": 12,
+        "admitted": 2,
+        "new_total": 8,
+        "new_admitted": 0,
+        "native_total": 4,
+        "native_admitted": 2,
+        "admission_pct": 16.67
+      }
+    },
+    "sol_judge_status": "PENDING_EXTERNAL_SOL_JUDGE (GPT-6.2 Sol API & v23_sol_full_scored.json not present on this host)"
+  }
+}

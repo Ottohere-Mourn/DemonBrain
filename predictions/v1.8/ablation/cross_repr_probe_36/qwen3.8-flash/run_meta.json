@@ -1,0 +1,16 @@
+{
+  "model_id": "qwen3.8-flash",
+  "provider_model": "qwen3.8-flash",
+  "prompt_file": "benchmark/v1.8/ablation/cross_repr_probe/prompts_g_new_24.jsonl",
+  "items_total": 24,
+  "items_completed": 24,
+  "errors_this_run": 0,
+  "started_at": "2026-12-26T11:37:05.578855+00:00",
+  "completed_at": "2026-12-26T12:10:33.709565+00:00",
+  "usage_totals": {
+    "prompt_tokens": 8486,
+    "completion_tokens": 1120204,
+    "reasoning_tokens": 979316,
+    "total_tokens": 1128690
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model_id": "qwen4-max",
+  "provider_model": "qwen4-max",
+  "prompt_file": "benchmark/v1.8/ablation/cross_repr_probe/prompts_g_new_24.jsonl",
+  "items_total": 24,
+  "items_completed": 24,
+  "errors_this_run": 0,
+  "started_at": "2026-12-26T12:11:08.078794+00:00",
+  "completed_at": "2026-12-26T12:44:21.119703+00:00",
+  "usage_totals": {
+    "prompt_tokens": 7862,
+    "completion_tokens": 854432,
+    "reasoning_tokens": 487203,
+    "total_tokens": 862294
+  }
+}
